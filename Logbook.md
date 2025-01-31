@@ -39,7 +39,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **3️⃣ Rectangle Perimeter & Area Calculator**  
-📂 **File:** `RectangleCalculator.java`  
+📂 **File:** `Main.java`  
 ✍ **Task:** Program to calculate the perimeter and area of a rectangle based on user input.  
 🔢 **Formula Used:**  
 - **Perimeter =** `2 * (length + height)`  
@@ -52,7 +52,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **4️⃣ Average of Two Numbers**  
-📂 **File:** `AverageCalculator.java`  
+📂 **File:** `Main.java`  
 ✍ **Task:** Program to calculate and display the average of two user-entered numbers.  
 🔄 **Testing:** Verified functionality for both whole and decimal values.  
 
@@ -63,7 +63,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **5️⃣ Swap Two Numbers**  
-📂 **File:** `NumberSwapper.java`  
+📂 **File:** `Main.java`  
 ✍ **Task:** Program that allows the user to enter two integers, then displays them in original and reversed order.  
 
 | 📷 Screenshot Evidence |
@@ -73,7 +73,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **6️⃣ Calculate Birth Year**  
-📂 **File:** `BirthYearCalculator.java`  
+📂 **File:** `Main.java`  
 ✍ **Task:** Program that calculates the year of birth based on user-input age.  
 
 | 📷 Screenshot Evidence |
@@ -83,7 +83,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **7️⃣ Calculate Days Alive**  
-📂 **File:** `DaysAliveCalculator.java`  
+📂 **File:** `Main.java`  
 ✍ **Task:** Modified previous program to ask for date of birth (day, month, year) and calculate how many days old the user is.  
 🛠 **Considerations:** Stored DOB components separately.  
 
@@ -94,7 +94,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **8️⃣ Feet to Miles Converter**  
-📂 **File:** `FeetToMilesConverter.java`  
+📂 **File:** `Main.java`  
 ✍ **Task:** Program that converts feet into miles (1 mile = 5280 feet).  
 
 | 📷 Screenshot Evidence |
@@ -104,7 +104,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **9️⃣ Simple Interest Calculator**  
-📂 **File:** `InterestCalculator.java`  
+📂 **File:** `Main.java`  
 ✍ **Task:** Calculates the total amount in a savings account after applying a 1% fixed interest rate.  
 
 | 📷 Screenshot Evidence |
