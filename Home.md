@@ -1,32 +1,42 @@
-# 📝 SWE4305 - OO Programming : Portfolio 001 
+# 📝 SWE4305 - OO Programming: Portfolio 001
 
-This wiki documents my progress and work for the OOP portfolio assessment in the SWE4305 module. Over the course of the semester, I will complete various exercises, two major projects, research, and a reflective review to demonstrate my understanding and application of object-oriented programming concepts and techniques.  
+This wiki documents my progress and work for the **OOP Portfolio Assessment** in the **SWE4305** module. Throughout the semester, I will complete:  
+
+✅ Weekly exercises  
+✅ Two major projects  
+✅ A research task  
+✅ A reflective review  
+
+Each component will demonstrate my **understanding and application of Object-Oriented Programming (OOP)** concepts.
 
 ---
 
 ## 📌 Module Details
 
-🔹 **Module:** SWE4305 - OO Programming: Portfolio 001
-🔹 **Tutor:** Andrew Stephenson
-🔹 **Semester:** 2
-🔹 **Due Date:** 📅 20/05/2025 ⏰ 23:59
-🔹 **KIS Weighting:** 100%
+| 🔹 **Module** | SWE4305 - OO Programming: Portfolio 001 |  
+|-------------|--------------------------------------|  
+| 👨‍🏫 **Tutor** | Andrew Stephenson |  
+| 📅 **Semester** | 2 |  
+| ⏳ **Due Date** | 20/05/2025 ⏰ 23:59 |  
+| ⚖️ **KIS Weighting** | 100% |
 
 ---
 
-## 📚 Key Learning Outcomes  
+## 📚 Key Learning Outcomes
 
-🔹 **Summarize** the basic principles of object-oriented design.  
-🔹 **Construct** logically correct programs using OOP constructs.  
-🔹 **Systematically test** programs to correct errors.  
-🔹 **Present** system structures and behavior using appropriate modeling standards.  
+✔️ **Summarize** fundamental object-oriented design principles.  
+✔️ **Construct** logically and syntactically correct OOP-based programs.  
+✔️ **Systematically test** programs to identify and fix errors.  
+✔️ **Present** system structures and behaviors using **UML modeling**.
 
 ---
 
-## 🔍 Portfolio Components  
+## 🔍 Portfolio Components
 
-🎯 Weekly Exercises **(25%)**  
-🎯 Project A: Playlist Application **(25%)**  
-🎯 Project B: Student Performance System **(35%)**  
-🎯 Research Task **(10%)**  
-🎯 Reflective Review **(5%)**  
+| 📌 **Component** | 📊 **Weighting** |  
+|----------------|---------------|  
+| 🏆 **Weekly Exercises** | 25% |  
+| 🎵 **Project A: Playlist Application** | 25% |  
+| 🎓 **Project B: Student Performance System** | 35% |  
+| 📖 **Research Task** | 10% |  
+| ✍️ **Reflective Review** | 5% |
