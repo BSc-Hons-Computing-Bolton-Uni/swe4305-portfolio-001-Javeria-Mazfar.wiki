@@ -4,6 +4,16 @@ This wiki documents my progress and work for the OOP portfolio assessment in the
 
 ---
 
+## 📌 Module Details
+
+🔹 **Module:** SWE4305 - OO Programming: Portfolio 001
+🔹 **Tutor:** Andrew Stephenson
+🔹 **Semester:** 2
+🔹 **Due Date:** 📅 20/05/2025 ⏰ 23:59
+🔹 **KIS Weighting:** 100%
+
+---
+
 ## 📚 Key Learning Outcomes  
 
 🔹 **Summarize** the basic principles of object-oriented design.  
