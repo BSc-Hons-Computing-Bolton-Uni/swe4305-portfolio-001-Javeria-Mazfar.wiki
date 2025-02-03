@@ -111,14 +111,6 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 |------------------------|
 | ![week1-9](https://github.com/user-attachments/assets/401f8356-38d4-4225-b606-5c9e6c9c8ffa) |
 
----
-
-### 🛠️ **Challenges & Solutions**  
-| 🚩 **Challenge** | ✅ **Solution** |  
-|-----------------|---------------|  
-| Handling decimal input for the average calculator | Used `nextDouble()` instead of `nextInt()`. |  
-| Ensuring correct date calculations for days alive | Used `LocalDate` and `ChronoUnit.DAYS.between()`. |  
-| Reversing two numbers without extra variables | Implemented swapping using arithmetic operations. |  
 
 </details>
 
