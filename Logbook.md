@@ -16,7 +16,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ### **1️⃣**  
 📂 **File:** `Main.java`  
-✍ **Task:** Added a line of code to output `"Hello World!"`.  
+✍ **Task:** Added a line of code to output "Hello World!".  
 🔄 **Action:** Compiled, executed, committed, and pushed changes to the repository.  
 
 | 📷 Screenshot Evidence |
@@ -27,10 +27,10 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ### **2️⃣**  
 📂 **File:** `Main.java`  
-✍ **Task:** Modified `Main.java` to prompt the user for their name and output `"Hello [Name]!"`.  
+✍ **Task:** Modified `Main.java` to prompt the user for their name and output "Hello [Name]!".  
 🔹 **Changes Made:**  
-- Declared a `String` variable to store user input.  
-- Used `Scanner` to read user input from the console.  
+- Declared a String variable to store user input.  
+- Used Scanner to read user input from the console.  
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -42,8 +42,8 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 📂 **File:** `Main.java`  
 ✍ **Task:** Program to calculate the perimeter and area of a rectangle based on user input.  
 🔢 **Formula Used:**  
-- **Perimeter =** `2 * (length + height)`  
-- **Area =** `length * height`  
+- **Perimeter =** 2 * (length + height) 
+- **Area =** length * height  
 
 | 📷 Screenshot Evidence |
 |------------------------|
