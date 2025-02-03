@@ -14,7 +14,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 <summary><b>📌 Week 1: Input/Output 🔽</b></summary>
 
 
-### **1️⃣**  
+### **Task 1️⃣**  
 📂 **File:** `Main.java`  
 ✍ **Task:** Added a line of code to output "Hello World!".  
 🔄 **Action:** Compiled, executed, committed, and pushed changes to the repository.  
@@ -25,7 +25,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ---
 
-### **2️⃣**  
+### **Task 2️⃣**  
 📂 **File:** `Main.java`  
 ✍ **Task:** Modified `Main.java` to prompt the user for their name and output "Hello [Name]!".  
 🔹 **Changes Made:**  
@@ -38,7 +38,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ---
 
-### **3️⃣**  
+### **Task 3️⃣**  
 📂 **File:** `Main.java`  
 ✍ **Task:** Program to calculate the perimeter and area of a rectangle based on user input.  
 🔢 **Formula Used:**  
@@ -51,7 +51,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ---
 
-### **4️⃣**  
+### **Task 4️⃣**  
 📂 **File:** `Main.java`  
 ✍ **Task:** Program to calculate and display the average of two user-entered numbers.  
 🔄 **Testing:** Verified functionality for both whole and decimal values.  
@@ -62,7 +62,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ---
 
-### **5️⃣**  
+### **Task 5️⃣**  
 📂 **File:** `Main.java`  
 ✍ **Task:** Program that allows the user to enter two integers, then displays them in original and reversed order.  
 
@@ -72,7 +72,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ---
 
-### **6️⃣**  
+### **Task 6️⃣**  
 📂 **File:** `Main.java`  
 ✍ **Task:** Program that calculates the year of birth based on user-input age.  
 
@@ -82,7 +82,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ---
 
-### **7️⃣**  
+### **Task 7️⃣**  
 📂 **File:** `Main.java`  
 ✍ **Task:** Modified previous program to ask for date of birth (day, month, year) and calculate how many days old the user is.  
 🛠 **Considerations:** Stored DOB components separately.  
@@ -93,7 +93,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ---
 
-### **8️⃣**  
+### **Task 8️⃣**  
 📂 **File:** `Main.java`  
 ✍ **Task:** Program that converts feet into miles (1 mile = 5280 feet).  
 
@@ -103,7 +103,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ---
 
-### **9️⃣**  
+### **Task 9️⃣**  
 📂 **File:** `Main.java`  
 ✍ **Task:** Calculates the total amount in a savings account after applying a 1% fixed interest rate.  
 
