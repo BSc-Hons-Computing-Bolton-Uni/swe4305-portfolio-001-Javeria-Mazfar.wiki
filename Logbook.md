@@ -119,6 +119,8 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 
 ### **Task 1️⃣**
+📂 **File:** `Main.java`
+✍ **Task:** Outputs a message if the user is 18 or older. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -127,6 +129,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **Task 2️⃣**
+📂 **File:** `Main.java`
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -135,6 +138,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **Task 3️⃣**
+📂 **File:** `Main.java`
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -143,6 +147,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **Task 4️⃣**
+📂 **File:** `Main.java`
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -151,6 +156,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **Task 5️⃣**
+📂 **File:** `Main.java`
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -159,6 +165,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **Task 6️⃣**
+📂 **File:** `Main.java`
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -167,6 +174,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **Task 7️⃣**
+📂 **File:** `Main.java`
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -175,6 +183,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **Task 8️⃣**
+📂 **File:** `Main.java`
 
 | 📷 Screenshot Evidence |
 |------------------------|
