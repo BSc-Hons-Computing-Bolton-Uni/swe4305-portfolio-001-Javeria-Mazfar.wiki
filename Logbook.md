@@ -130,6 +130,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ### **Task 2️⃣**
 📂 **File:** `Main.java`
+✍ **Task:** Asks the user to enter the letter grade and then it converts into university undergraduate classification. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -139,6 +140,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ### **Task 3️⃣**
 📂 **File:** `Main.java`
+✍ **Task:** Outputs the digit between the range of 0 to 9 using a loop. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
