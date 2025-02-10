@@ -85,7 +85,6 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 7️⃣**  
 📂 **File:** `Main.java`  
 ✍ **Task:** Modified previous program to ask for date of birth (day, month, year) and calculate how many days old the user is.  
-🛠 **Considerations:** Stored DOB components separately.  
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -111,6 +110,15 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 |------------------------|
 | ![week1-9](https://github.com/user-attachments/assets/401f8356-38d4-4225-b606-5c9e6c9c8ffa) |
 
+</details>
+
+---
+
+<details>
+<summary><b>📌 Week 2: Iteration/Selection 🔽</b></summary>
+
+
+### **Task 1️⃣**
 
 </details>
 
