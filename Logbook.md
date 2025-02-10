@@ -120,6 +120,68 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ### **Task 1️⃣**
 
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week2-1](https://github.com/user-attachments/assets/34e91e80-3b99-4618-8ed7-60c6fc6607bc) |
+
+---
+
+### **Task 2️⃣**
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week2-2](https://github.com/user-attachments/assets/6a863f3f-184c-4c98-a7fa-a42a713fe1de) |
+
+---
+
+### **Task 3️⃣**
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week2-3](https://github.com/user-attachments/assets/07dcc64e-64e4-4fdd-87e2-a241cffbb56b) |
+
+---
+
+### **Task 4️⃣**
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week2-4](https://github.com/user-attachments/assets/30b09809-53dd-4d93-854a-12d0596752f7) |
+
+---
+
+### **Task 5️⃣**
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week2-5](https://github.com/user-attachments/assets/b12c1287-65f0-4f44-9b7c-f889765c5bd4) |
+
+---
+
+### **Task 6️⃣**
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week2-6](https://github.com/user-attachments/assets/17eb8327-5239-4f21-a9be-bc449b501734) |
+
+---
+
+### **Task 7️⃣**
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week2-7](https://github.com/user-attachments/assets/9e4a4aca-0707-4db8-924d-433bac81e385) |
+
+---
+
+### **Task 8️⃣**
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week2-8](https://github.com/user-attachments/assets/430cff2d-51bc-46b5-880b-7699b444755f) |
+
+---
+
 </details>
 
 ---
