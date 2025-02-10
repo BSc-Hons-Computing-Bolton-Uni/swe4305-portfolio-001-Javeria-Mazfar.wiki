@@ -17,7 +17,6 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 1️⃣**  
 📂 **File:** `Main.java`  
 ✍ **Task:** Added a line of code to output "Hello World!".  
-🔄 **Action:** Compiled, executed, committed, and pushed changes to the repository.  
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -27,10 +26,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ### **Task 2️⃣**  
 📂 **File:** `Main.java`  
-✍ **Task:** Modified `Main.java` to prompt the user for their name and output "Hello [Name]!".  
-🔹 **Changes Made:**  
-- Declared a String variable to store user input.  
-- Used Scanner to read user input from the console.  
+✍ **Task:** Modified `Main.java` to prompt the user for their name and output "Hello [Name]!".   
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -40,10 +36,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ### **Task 3️⃣**  
 📂 **File:** `Main.java`  
-✍ **Task:** Program to calculate the perimeter and area of a rectangle based on user input.  
-🔢 **Formula Used:**  
-- **Perimeter =** 2 * (length + height) 
-- **Area =** length * height  
+✍ **Task:** Program to calculate the perimeter and area of a rectangle based on user input.   
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -54,7 +47,6 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 4️⃣**  
 📂 **File:** `Main.java`  
 ✍ **Task:** Program to calculate and display the average of two user-entered numbers.  
-🔄 **Testing:** Verified functionality for both whole and decimal values.  
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -120,6 +112,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ### **Task 1️⃣**
 📂 **File:** `Main.java`
+
 ✍ **Task:** Outputs a message if the user is 18 or older. 
 
 | 📷 Screenshot Evidence |
@@ -130,6 +123,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ### **Task 2️⃣**
 📂 **File:** `Main.java`
+
 ✍ **Task:** Asks the user to enter the letter grade and then it converts into university undergraduate classification. 
 
 | 📷 Screenshot Evidence |
@@ -140,6 +134,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ### **Task 3️⃣**
 📂 **File:** `Main.java`
+
 ✍ **Task:** Outputs the digit between the range of 0 to 9 using a loop. 
 
 | 📷 Screenshot Evidence |
@@ -151,6 +146,8 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 4️⃣**
 📂 **File:** `Main.java`
 
+✍ **Task:** Programme that uses a loop to print seven times multiplication. 
+
 | 📷 Screenshot Evidence |
 |------------------------|
 | ![week2-4](https://github.com/user-attachments/assets/30b09809-53dd-4d93-854a-12d0596752f7) |
@@ -159,6 +156,8 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ### **Task 5️⃣**
 📂 **File:** `Main.java`
+
+✍ **Task:** Asks the user to choose which number they want to get multiplication table for. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -169,6 +168,8 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 6️⃣**
 📂 **File:** `Main.java`
 
+✍ **Task:** Extends previous programme and uses do while loop to ask user if they wish to continue if not displays a goodbye message. 
+
 | 📷 Screenshot Evidence |
 |------------------------|
 | ![week2-6](https://github.com/user-attachments/assets/17eb8327-5239-4f21-a9be-bc449b501734) |
@@ -177,6 +178,8 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ### **Task 7️⃣**
 📂 **File:** `Main.java`
+
+✍ **Task:** Programme that converts the users entered exam marks to the grade they would achieve. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -187,11 +190,11 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 8️⃣**
 📂 **File:** `Main.java`
 
+✍ **Task:** Programme that print only even numbers from a loop that repeat 10 times. 
+
 | 📷 Screenshot Evidence |
 |------------------------|
 | ![week2-8](https://github.com/user-attachments/assets/430cff2d-51bc-46b5-880b-7699b444755f) |
-
----
 
 </details>
 
