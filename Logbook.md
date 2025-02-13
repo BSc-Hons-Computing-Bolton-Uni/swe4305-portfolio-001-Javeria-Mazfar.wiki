@@ -203,6 +203,11 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 <details>
 <summary><b>📌 Week 3: Classes and Objects 🔽</b></summary>
 
+---
+
+> ⚠️ **Important Note:**  The screenshots for this week were taken after completing all the tasks. As a result, there may be minor syntax errors in some images such as a missing bracket at the end. I appreciate your understanding, please refer to the corresponding java file to see the full code.
+
+---
 
 ### **Task 1️⃣**
 📂 **File:** `Student.java`
