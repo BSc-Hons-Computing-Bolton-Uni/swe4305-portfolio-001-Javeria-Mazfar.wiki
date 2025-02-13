@@ -205,7 +205,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 
 ### **Task 1️⃣**
-📂 **File:** `Main.java`
+📂 **File:** `Student.java`
 
 ✍ **Task:** Outputs a message if the user is 18 or older. 
 
@@ -216,24 +216,24 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **Task 2️⃣**
-📂 **File:** `Main.java`
+📂 **File:** `Student.java`
 
 ✍ **Task:** Outputs a message if the user is 18 or older. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
-| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+| ![week3-2](https://github.com/user-attachments/assets/0bdf74c8-6af9-4075-b0c1-e7eaa2debc7f) |
 
 ---
 
 ### **Task 3️⃣**
-📂 **File:** `Main.java`
+📂 **File:** `Student.java`
 
 ✍ **Task:** Outputs a message if the user is 18 or older. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
-| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+| ![week3-3](https://github.com/user-attachments/assets/58f011e2-7f51-4b52-aa34-53db1eb5efd6) |
 
 ---
 
@@ -244,7 +244,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 | 📷 Screenshot Evidence |
 |------------------------|
-| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+| ![week3-44](https://github.com/user-attachments/assets/8377a41c-35c8-4cbe-ae8a-31a6fa686cf1) |
 
 ---
 
@@ -255,62 +255,62 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 | 📷 Screenshot Evidence |
 |------------------------|
-| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+| ![week3-5](https://github.com/user-attachments/assets/1c400041-9b08-408d-975c-7583d53215e5) |
 
 ---
 
 ### **Task 6️⃣**
-📂 **File:** `Main.java`
+📂 **File:** `Course.java`
 
 ✍ **Task:** Outputs a message if the user is 18 or older. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
-| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+| ![week3-6](https://github.com/user-attachments/assets/7739ac40-c850-4689-8d9b-dbfbaab12d62) |
 
 ---
 
 ### **Task 7️⃣**
-📂 **File:** `Main.java`
+📂 **File:** `Course.java`
 
 ✍ **Task:** Outputs a message if the user is 18 or older. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
-| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+| ![week3-77](https://github.com/user-attachments/assets/dcb38122-cd1f-463a-8c45-270935fcc0d8) |
 
 ---
 
 ### **Task 8️⃣**
-📂 **File:** `Main.java`
+📂 **File:** `Student.java`
 
 ✍ **Task:** Outputs a message if the user is 18 or older. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
-| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+| ![week3-8](https://github.com/user-attachments/assets/e389d067-04dc-4d96-bc31-f44f6f5656d0) |
 
 ---
 
 ### **Task 9️⃣**
-📂 **File:** `Main.java`
+📂 **File:** `Student.java`
 
 ✍ **Task:** Outputs a message if the user is 18 or older. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
-| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+| ![week3-9](https://github.com/user-attachments/assets/7105449b-bf59-4998-8a79-aaa66c69444e) |
 
 ---
 
 ### **Task 🔟**
-📂 **File:** `Main.java`
+📂 **File:** `Student.java`
 
 ✍ **Task:** Outputs a message if the user is 18 or older. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
-| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+| ![week3-10](https://github.com/user-attachments/assets/ec38c3c2-23f6-42bd-94d8-c1649e49fcdd) |
 
 ---
 
@@ -321,7 +321,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 | 📷 Screenshot Evidence |
 |------------------------|
-| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+| ![week3-1112](https://github.com/user-attachments/assets/49af3b46-0a0f-46be-b481-acd15275e087) |
 
 ---
 
@@ -332,7 +332,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 | 📷 Screenshot Evidence |
 |------------------------|
-| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+| ![week3-11](https://github.com/user-attachments/assets/2c23c670-4e54-4e0c-b7fc-60a4df410694) |
 
 </details>
 
