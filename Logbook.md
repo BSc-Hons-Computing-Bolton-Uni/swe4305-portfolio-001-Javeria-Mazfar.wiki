@@ -113,7 +113,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 1️⃣**
 📂 **File:** `Main.java`
 
-✍ **Task:** Outputs a message if the user is 18 or older. 
+✍ **Task:** Outputting a message if the user is 18 or older. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -124,7 +124,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 2️⃣**
 📂 **File:** `Main.java`
 
-✍ **Task:** Asks the user to enter the letter grade and then it converts into university undergraduate classification. 
+✍ **Task:** Asking the user to enter the letter grade and then converting it into university undergraduate classification. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -135,7 +135,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 3️⃣**
 📂 **File:** `Main.java`
 
-✍ **Task:** Outputs the digit between the range of 0 to 9 using a loop. 
+✍ **Task:** Outputting the digit between the range of 0 to 9 using a loop. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -157,7 +157,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 5️⃣**
 📂 **File:** `Main.java`
 
-✍ **Task:** Asks the user to choose which number they want to get multiplication table for. 
+✍ **Task:** Asking the user to choose which number they want to get multiplication table for. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -168,7 +168,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 6️⃣**
 📂 **File:** `Main.java`
 
-✍ **Task:** Extends previous program and uses do while loop to ask user if they wish to continue if not displays a goodbye message. 
+✍ **Task:** Extending the previous program and using do while loop to ask user if they wish to continue if not displaying a goodbye message. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
