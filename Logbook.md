@@ -146,7 +146,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 4️⃣**
 📂 **File:** `Main.java`
 
-✍ **Task:** Programme that uses a loop to print seven times multiplication. 
+✍ **Task:** Program that uses a loop to print seven times multiplication. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -168,7 +168,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 6️⃣**
 📂 **File:** `Main.java`
 
-✍ **Task:** Extends previous programme and uses do while loop to ask user if they wish to continue if not displays a goodbye message. 
+✍ **Task:** Extends previous program and uses do while loop to ask user if they wish to continue if not displays a goodbye message. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -179,7 +179,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 7️⃣**
 📂 **File:** `Main.java`
 
-✍ **Task:** Programme that converts the users entered exam marks to the grade they would achieve. 
+✍ **Task:** Program that converts the users entered exam marks to the grade they would achieve. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -190,11 +190,149 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 8️⃣**
 📂 **File:** `Main.java`
 
-✍ **Task:** Programme that print only even numbers from a loop that repeat 10 times. 
+✍ **Task:** Program that print only even numbers from a loop that repeat 10 times. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
 | ![week2-8](https://github.com/user-attachments/assets/430cff2d-51bc-46b5-880b-7699b444755f) |
+
+</details>
+
+---
+
+<details>
+<summary><b>📌 Week 3: Classes and Objects 🔽</b></summary>
+
+
+### **Task 1️⃣**
+📂 **File:** `Main.java`
+
+✍ **Task:** Outputs a message if the user is 18 or older. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+
+---
+
+### **Task 2️⃣**
+📂 **File:** `Main.java`
+
+✍ **Task:** Outputs a message if the user is 18 or older. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+
+---
+
+### **Task 3️⃣**
+📂 **File:** `Main.java`
+
+✍ **Task:** Outputs a message if the user is 18 or older. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+
+---
+
+### **Task 4️⃣**
+📂 **File:** `Main.java`
+
+✍ **Task:** Outputs a message if the user is 18 or older. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+
+---
+
+### **Task 5️⃣**
+📂 **File:** `Main.java`
+
+✍ **Task:** Outputs a message if the user is 18 or older. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+
+---
+
+### **Task 6️⃣**
+📂 **File:** `Main.java`
+
+✍ **Task:** Outputs a message if the user is 18 or older. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+
+---
+
+### **Task 7️⃣**
+📂 **File:** `Main.java`
+
+✍ **Task:** Outputs a message if the user is 18 or older. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+
+---
+
+### **Task 8️⃣**
+📂 **File:** `Main.java`
+
+✍ **Task:** Outputs a message if the user is 18 or older. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+
+---
+
+### **Task 9️⃣**
+📂 **File:** `Main.java`
+
+✍ **Task:** Outputs a message if the user is 18 or older. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+
+---
+
+### **Task 🔟**
+📂 **File:** `Main.java`
+
+✍ **Task:** Outputs a message if the user is 18 or older. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+
+---
+
+### **Task 1️⃣1️⃣**
+📂 **File:** `Main.java`
+
+✍ **Task:** Outputs a message if the user is 18 or older. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
+
+---
+
+### **Task 1️⃣2️⃣**
+📂 **File:** `Main.java`
+
+✍ **Task:** Outputs a message if the user is 18 or older. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week3-1](https://github.com/user-attachments/assets/8cf57f42-9b08-4e17-93ea-43c6786851fb) |
 
 </details>
 
