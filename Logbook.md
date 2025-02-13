@@ -207,7 +207,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 1️⃣**
 📂 **File:** `Student.java`
 
-✍ **Task:** Outputs a message if the user is 18 or older. 
+✍ **Task:** Creating the Student Class with ID and Name Attributes. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -218,7 +218,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 2️⃣**
 📂 **File:** `Student.java`
 
-✍ **Task:** Outputs a message if the user is 18 or older. 
+✍ **Task:** Defining a Constructor for Student Attributes. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -229,7 +229,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 3️⃣**
 📂 **File:** `Student.java`
 
-✍ **Task:** Outputs a message if the user is 18 or older. 
+✍ **Task:** Implementing a Print Method for Student Details. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -240,7 +240,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 4️⃣**
 📂 **File:** `Main.java`
 
-✍ **Task:** Outputs a message if the user is 18 or older. 
+✍ **Task:** Instantiating and Testing a Student Object. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -251,7 +251,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 5️⃣**
 📂 **File:** `Main.java`
 
-✍ **Task:** Outputs a message if the user is 18 or older. 
+✍ **Task:** Verifying Student Object Data with the Print Method. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -262,7 +262,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 6️⃣**
 📂 **File:** `Course.java`
 
-✍ **Task:** Outputs a message if the user is 18 or older. 
+✍ **Task:** Creating the Course Class with Code and Name Attributes. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -273,7 +273,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 7️⃣**
 📂 **File:** `Course.java`
 
-✍ **Task:** Outputs a message if the user is 18 or older. 
+✍ **Task:** Adding a Constructor and Print Method for Course Class. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -284,7 +284,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 8️⃣**
 📂 **File:** `Student.java`
 
-✍ **Task:** Outputs a message if the user is 18 or older. 
+✍ **Task:** Integrating a Course Object within the Student Class. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -295,7 +295,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 9️⃣**
 📂 **File:** `Student.java`
 
-✍ **Task:** Outputs a message if the user is 18 or older. 
+✍ **Task:** Implementing an Enrolment Method in the Student Class. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -306,7 +306,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 🔟**
 📂 **File:** `Student.java`
 
-✍ **Task:** Outputs a message if the user is 18 or older. 
+✍ **Task:** Modifying the Print Method to Display Course Details. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -317,7 +317,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 1️⃣1️⃣**
 📂 **File:** `Main.java`
 
-✍ **Task:** Outputs a message if the user is 18 or older. 
+✍ **Task:** Instantiating a Course Object and Enrolling a Student. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -328,7 +328,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 1️⃣2️⃣**
 📂 **File:** `Main.java`
 
-✍ **Task:** Outputs a message if the user is 18 or older. 
+✍ **Task:** Final Testing: Displaying Student and Course Information. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
