@@ -343,6 +343,137 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ---
 
+<details>
+<summary><b>📌 Week 4: Data Structures & Collections 🔽</b></summary>
+
+---
+
+> ⚠️ **Important Note:**  The screenshots for this week were taken after completing all the tasks. As a result, there may be minor syntax errors in some images such as a missing bracket at the end. I appreciate your understanding, please refer to the corresponding java file to see the full code.
+
+---
+
+### **Task 1️⃣**
+📂 **File:** `Student.java`
+
+✍ **Task:** Creating the Student Class with ID and Name Attributes. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![Week4-1](https://github.com/user-attachments/assets/fe91066a-9543-45ba-817c-e38c3cc83c58) |
+
+---
+
+### **Task 2️⃣**
+📂 **File:** `Student.java`
+
+✍ **Task:** Defining a Constructor for Student Attributes. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![Week4-2](https://github.com/user-attachments/assets/c90cafc9-12bd-4676-a3fd-6ec13a002b71) |
+
+---
+
+### **Task 3️⃣**
+📂 **File:** `Student.java`
+
+✍ **Task:** Implementing a Print Method for Student Details. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![Week4-3](https://github.com/user-attachments/assets/f2575f32-f050-414a-babc-fd8055fbfc49) |
+
+---
+
+### **Task 4️⃣**
+📂 **File:** `Main.java`
+
+✍ **Task:** Instantiating and Testing a Student Object. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![Week4-4](https://github.com/user-attachments/assets/60216113-a523-4690-bf65-5ab37ab27c03) |
+
+---
+
+### **Task 5️⃣**
+📂 **File:** `Main.java`
+
+✍ **Task:** Verifying Student Object Data with the Print Method. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![Week4-5](https://github.com/user-attachments/assets/b2cea4dc-ec9a-41c9-ae43-45a17c942016) |
+
+---
+
+### **Task 6️⃣**
+📂 **File:** `Course.java`
+
+✍ **Task:** Creating the Course Class with Code and Name Attributes. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![Week4-6](https://github.com/user-attachments/assets/f2b9a411-da24-4886-95cb-a49d4c201bb0) |
+
+---
+
+### **Task 7️⃣**
+📂 **File:** `Course.java`
+
+✍ **Task:** Adding a Constructor and Print Method for Course Class. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![Week4-7](https://github.com/user-attachments/assets/bf6f385a-dd2f-40a2-b599-a70250fd2405) |
+
+---
+
+### **Task 8️⃣**
+📂 **File:** `Student.java`
+
+✍ **Task:** Integrating a Course Object within the Student Class. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![Week4-8](https://github.com/user-attachments/assets/28c207d6-b837-420b-87f8-b1bb5b5562de) |
+
+---
+
+### **Task 9️⃣**
+📂 **File:** `Student.java`
+
+✍ **Task:** Implementing an Enrolment Method in the Student Class. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![Week4-9](https://github.com/user-attachments/assets/e2a9608b-762b-48ba-b0da-9087ef4001d3) |
+
+---
+
+### **Task 🔟**
+📂 **File:** `Student.java`
+
+✍ **Task:** Modifying the Print Method to Display Course Details. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![Week4-10](https://github.com/user-attachments/assets/5f820d40-9eee-42e4-a679-1f110fcba69b) |
+
+---
+
+### **Task 1️⃣1️⃣**
+📂 **File:** `Main.java`
+
+✍ **Task:** Instantiating a Course Object and Enrolling a Student. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![Week4-11](https://github.com/user-attachments/assets/41bf8441-e207-4510-bd89-0bed4fc35fa6) |
+
+</details>
+
+---
 
 ## 📌 More Weeks Coming Soon...  
 (Javeria Mazfar)
