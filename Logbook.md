@@ -475,8 +475,76 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 
 ---
 
-## 📌 More Weeks Coming Soon...  
-(Javeria Mazfar)
+<details>
+<summary><b>📌 Week 5: Consolidation 🔽</b></summary>
+
+
+### **Task 1️⃣**
+📂 **File:** `StockList.java`, `Product.java`, `StockDemo.java`
+
+✍ **Task:** Create classes for Product, StockList and StockDemo. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week5-1](https://github.com/user-attachments/assets/9efed281-741c-4718-8a81-cc539529a331) |
 
 ---
+
+### **Task 2️⃣**
+📂 **File:** `Product.java`
+
+✍ **Task:** Create the Product class with attributes: id, name, and quantity. Include constructor, setter, getter, and print methods. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week5-2](https://github.com/user-attachments/assets/74f80b4e-7633-4354-aa40-1ca55e6bb35c) |
+
+---
+
+### **Task 3️⃣**
+📂 **File:** `StockList.java`
+
+✍ **Task:** Create the StockList class with methods to add, remove, and search for products in an ArrayList. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week5-3](https://github.com/user-attachments/assets/9aa51846-72f7-41ed-bd54-6b19ea8d50e5) |
+
+---
+
+### **Task 4️⃣**
+📂 **File:** `StockDemo.java`
+
+✍ **Task:**  Define the StockDemo class with test methods to create, add, remove, print, and search products.
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week5-4](https://github.com/user-attachments/assets/907c56c5-7e4b-47e6-8309-abdbb33fe563) |
+
+---
+
+### **Task 5️⃣**
+📂 **File:** `StockDemo.java`
+
+✍ **Task:** Define the run method in StockDemo to call the test methods from Task 4. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week5-5](https://github.com/user-attachments/assets/842e353f-6a9d-4271-9923-cf714930b3aa) |
+
+---
+
+### **Task 6️⃣**
+📂 **File:** `Main.java`
+
+✍ **Task:** Instantiate the StockDemo class and call the run method to start the program. 
+
+| 📷 Screenshot Evidence |
+|------------------------|
+| ![week5-6](https://github.com/user-attachments/assets/2d6c4f9b-d601-43a5-af54-130e12f452a4) |
+
+</details>
+
+---
+
 
