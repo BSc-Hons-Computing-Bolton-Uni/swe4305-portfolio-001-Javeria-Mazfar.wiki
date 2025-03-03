@@ -364,7 +364,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **Task 2️⃣**
-📂 **File:** `Student.java`
+📂 **File:** `Course.java`
 
 ✍ **Task:** In the Course class, add an ArrayList<Module> attribute. In the constructor, add four module objects with names and codes. 
 
@@ -375,7 +375,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **Task 3️⃣**
-📂 **File:** `Student.java`
+📂 **File:** `Course.java`
 
 ✍ **Task:** Modify the print method in Course to display the details of all stored modules.
 
@@ -386,7 +386,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **Task 4️⃣**
-📂 **File:** `Main.java`
+📂 **File:** `Student.java`
 
 ✍ **Task:** Add an integer array in Student to store four marks (values 0-100). 
 
@@ -397,7 +397,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **Task 5️⃣**
-📂 **File:** `Main.java`
+📂 **File:** `Student.java`
 
 ✍ **Task:** Assign each mark to a module inside the Student constructor. 
 
@@ -408,7 +408,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **Task 6️⃣**
-📂 **File:** `Course.java`
+📂 **File:** `Student.java`
 
 ✍ **Task:** Update the print method to display module details along with the assigned marks. 
 
@@ -419,7 +419,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **Task 7️⃣**
-📂 **File:** `Course.java`
+📂 **File:** `Student.java`
 
 ✍ **Task:** Implement a random number generator (0-100) to assign marks to modules.
 
@@ -430,7 +430,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **Task 8️⃣**
-📂 **File:** `Student.java`
+📂 **File:** `Module.java`
 
 ✍ **Task:** In Module, write a method to convert marks to letter grades using selection logic and print grades alongside marks. 
 
@@ -441,7 +441,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **Task 9️⃣**
-📂 **File:** `Student.java`
+📂 **File:** `Module.java`
 
 ✍ **Task:** Modify this to use an enum type for Grade. 
 
@@ -452,7 +452,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **Task 🔟**
-📂 **File:** `Student.java`
+📂 **File:** `ModuleMark.java`
 
 ✍ **Task:** Create a ModuleMark class to separate marks from students and modules. Assign random marks to students' modules. 
 
@@ -463,7 +463,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **Task 1️⃣1️⃣**
-📂 **File:** `Main.java`
+📂 **File:** `ModuleMark.java`
 
 ✍ **Task:** Calculate and print the minimum, maximum, and mean marks along with corresponding student names. 
 
