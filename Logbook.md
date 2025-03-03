@@ -355,7 +355,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 1️⃣**
 📂 **File:** `Student.java`
 
-✍ **Task:** Creating the Student Class with ID and Name Attributes. 
+✍ **Task:** Create a Module class with attributes: moduleName and moduleCode, passed into the constructor. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -366,7 +366,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 2️⃣**
 📂 **File:** `Student.java`
 
-✍ **Task:** Defining a Constructor for Student Attributes. 
+✍ **Task:** In the Course class, add an ArrayList<Module> attribute. In the constructor, add four module objects with names and codes. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -377,7 +377,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 3️⃣**
 📂 **File:** `Student.java`
 
-✍ **Task:** Implementing a Print Method for Student Details. 
+✍ **Task:** Modify the print method in Course to display the details of all stored modules.
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -388,7 +388,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 4️⃣**
 📂 **File:** `Main.java`
 
-✍ **Task:** Instantiating and Testing a Student Object. 
+✍ **Task:** Add an integer array in Student to store four marks (values 0-100). 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -399,7 +399,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 5️⃣**
 📂 **File:** `Main.java`
 
-✍ **Task:** Verifying Student Object Data with the Print Method. 
+✍ **Task:** Assign each mark to a module inside the Student constructor. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -410,7 +410,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 6️⃣**
 📂 **File:** `Course.java`
 
-✍ **Task:** Creating the Course Class with Code and Name Attributes. 
+✍ **Task:** Update the print method to display module details along with the assigned marks. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -421,7 +421,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 7️⃣**
 📂 **File:** `Course.java`
 
-✍ **Task:** Adding a Constructor and Print Method for Course Class. 
+✍ **Task:** Implement a random number generator (0-100) to assign marks to modules.
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -432,7 +432,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 8️⃣**
 📂 **File:** `Student.java`
 
-✍ **Task:** Integrating a Course Object within the Student Class. 
+✍ **Task:** In Module, write a method to convert marks to letter grades using selection logic and print grades alongside marks. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -443,7 +443,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 9️⃣**
 📂 **File:** `Student.java`
 
-✍ **Task:** Implementing an Enrolment Method in the Student Class. 
+✍ **Task:** Modify this to use an enum type for Grade. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -454,7 +454,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 🔟**
 📂 **File:** `Student.java`
 
-✍ **Task:** Modifying the Print Method to Display Course Details. 
+✍ **Task:** Create a ModuleMark class to separate marks from students and modules. Assign random marks to students' modules. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
@@ -465,7 +465,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ### **Task 1️⃣1️⃣**
 📂 **File:** `Main.java`
 
-✍ **Task:** Instantiating a Course Object and Enrolling a Student. 
+✍ **Task:** Calculate and print the minimum, maximum, and mean marks along with corresponding student names. 
 
 | 📷 Screenshot Evidence |
 |------------------------|
