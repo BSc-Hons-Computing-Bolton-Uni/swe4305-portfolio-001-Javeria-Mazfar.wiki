@@ -353,7 +353,7 @@ This logbook documents **five weeks of exercises**, each contributing **5%** tow
 ---
 
 ### **Task 1️⃣**
-📂 **File:** `Student.java`
+📂 **File:** `Module.java`
 
 ✍ **Task:** Create a Module class with attributes: moduleName and moduleCode, passed into the constructor. 
 
