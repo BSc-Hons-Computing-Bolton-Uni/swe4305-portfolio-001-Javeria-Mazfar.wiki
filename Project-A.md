@@ -164,31 +164,39 @@ Below is a description of use cases for the playlist.
 
 ### **Screenshot 6️⃣**
 
-| 📷 Screenshot Evidence |
+| 📷 Test Case 6 - Filter songs by play count (matching songs) |
 |------------------------|
-| ![Screenshot 2025-03-17 113853](https://github.com/user-attachments/assets/3501d292-7977-4b27-b283-da23554ff7b6) |
+| ![Screenshot 2025-03-17 113712](https://github.com/user-attachments/assets/3d628255-7231-4471-abf4-ffd11ce3efca) |
 
 ---
 
 ### **Screenshot 7️⃣**
 
-| 📷 Screenshot Evidence |
+| 📷 Test Case 7 - Filter songs by play count (no matches) |
 |------------------------|
-| ![Screenshot 2025-03-17 114052](https://github.com/user-attachments/assets/315fc8e8-c686-4521-bfc5-1241f3251a64) |
+| ![Screenshot 2025-03-17 113853](https://github.com/user-attachments/assets/3501d292-7977-4b27-b283-da23554ff7b6) |
 
 ---
 
 ### **Screenshot 8️⃣**
 
-| 📷 Screenshot Evidence |
+| 📷 Test Case 8 - Play an existing song |
 |------------------------|
-| ![Screenshot 2025-03-17 114216](https://github.com/user-attachments/assets/7e7879e7-702c-4f82-a9ca-fa91d30b670a) |
+| ![Screenshot 2025-03-17 114052](https://github.com/user-attachments/assets/315fc8e8-c686-4521-bfc5-1241f3251a64) |
 
 ---
 
 ### **Screenshot 9️⃣**
 
-| 📷 Screenshot Evidence |
+| 📷 Test Case 9 - Play a non-existing song |
+|------------------------|
+| ![Screenshot 2025-03-17 114216](https://github.com/user-attachments/assets/7e7879e7-702c-4f82-a9ca-fa91d30b670a) |
+
+---
+
+### **Screenshot 🔟**
+
+| 📷 Test Case 10 - Exit the application |
 |------------------------|
 | ![Screenshot 2025-03-17 114353](https://github.com/user-attachments/assets/e1332908-fcf6-4f51-a64e-4938fdffb57a)|
 
