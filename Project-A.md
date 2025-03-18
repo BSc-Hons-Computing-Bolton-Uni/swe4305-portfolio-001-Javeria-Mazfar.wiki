@@ -108,18 +108,18 @@ Below is a description of use cases for the playlist.
 <details>
 <summary><b>📌  Blackbox testing 🔽</b></summary>
 
-| 🆂 Test No | 📝 Proposed Test | 🎤 Data Entered | ✅ Expected Result | 🎯 Actual Result | 📷 Evidence | 🗒️ Comments |
+| 🆂 Test No | 📝 Proposed Test | 🎤 Data Entered | ✅ Expected Result | 🎯 Actual Result | 🖼️ Evidence | 🗒️ Comments |
 |-----------|-----------------|----------------|--------------------|----------------|------------|----------|
-| **1** | Add a new song | **Title:** "Summertime Sadness" <br> **Artist:** "Lana Del Rey" <br> **Play Count:** 1,796,611,957 | Song added successfully to the playlist. | ✅ Works as expected | [📸 Screenshot 1](https://github.com/user-attachments/assets/ee97af08-89c7-45a9-94c6-dbcf2ba5499e) | Adding songs functions correctly. |
-| **2** | Remove an existing song | **Title:** "Closer" | Message: "Song 'Closer' removed successfully." | ✅ Works as expected | [📸 Screenshot 2](https://github.com/user-attachments/assets/a08e5f5b-35fb-4b23-b25c-950821122d50) | Song removal tested and confirmed. |
-| **3** | Remove a non-existing song | **Title:** "Die With A Smile" | Message: "Song not found in the playlist." | ✅ Works as expected | [📸 Screenshot 3](https://github.com/user-attachments/assets/f1550a06-ec36-4f91-8021-cfccab322819) | Case-sensitive removal handled well. |
-| **4** | Print all songs when playlist is populated | - | All song details displayed. | ✅ Works as expected | [📸 Screenshot 4](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) | Playlist displays properly. |
-| **5** | Print all songs when playlist is empty | - | Message: "No songs in the playlist." | ✅ Works as expected | [📸 Screenshot 5](https://github.com/user-attachments/assets/3d628255-7231-4471-abf4-ffd11ce3efca) | Empty playlist handled correctly. |
-| **6** | Filter songs by play count (matching songs) | **Play Count:** 3,500,000,000 | Songs with play count above threshold displayed. | ✅ Works as expected | [📸 Screenshot 6](https://github.com/user-attachments/assets/3d628255-7231-4471-abf4-ffd11ce3efca) | Filtering logic confirmed. |
-| **7** | Filter songs by play count (no matches) | **Play Count:** 10,000,000,000 | Message: "No songs found with more than X plays." | ✅ Works as expected | [📸 Screenshot 7](https://github.com/user-attachments/assets/3501d292-7977-4b27-b283-da23554ff7b6) | Correctly identifies no matches. |
-| **8** | Play an existing song | **Title:** "Yellow" | Message: "Playing: Yellow by Coldplay"; play count incremented by 1. | ✅ Works as expected | [📸 Screenshot 8](https://github.com/user-attachments/assets/315fc8e8-c686-4521-bfc5-1241f3251a64) | Play count increments successfully. |
-| **9** | Play a non-existing song | **Title:** "Die With A Smile" | Message: "Song not found in the playlist." | ✅ Works as expected | [📸 Screenshot 9](https://github.com/user-attachments/assets/7e7879e7-702c-4f82-a9ca-fa91d30b670a) | Graceful handling of invalid input. |
-| **10** | Exit the application | **Choice:** 6 | Message: "Exiting the application. Goodbye!" | ✅ Works as expected | [📸 Screenshot 10](https://github.com/user-attachments/assets/e1332908-fcf6-4f51-a64e-4938fdffb57a) | Application exits safely. |
+| **1** | Add a new song | **Title:** "Summertime Sadness" <br> **Artist:** "Lana Del Rey" <br> **Play Count:** 1,796,611,957 | Song added successfully to the playlist. | ✅ Works as expected | Refer to Screenshot 1 | Adding songs functions correctly. |
+| **2** | Remove an existing song | **Title:** "Closer" | Message: "Song 'Closer' removed successfully." | ✅ Works as expected | Refer to Screenshot 2 | Song removal tested and confirmed. |
+| **3** | Remove a non-existing song | **Title:** "Die With A Smile" | Message: "Song not found in the playlist." | ✅ Works as expected | Refer to Screenshot 3 | Case-sensitive removal handled well. |
+| **4** | Print all songs when playlist is populated | - | All song details displayed. | ✅ Works as expected | Refer to Screenshot 4 | Playlist displays properly. |
+| **5** | Print all songs when playlist is empty | - | Message: "No songs in the playlist." | ✅ Works as expected | Refer to Screenshot 5 | Empty playlist handled correctly. |
+| **6** | Filter songs by play count (matching songs) | **Play Count:** 3,500,000,000 | Songs with play count above threshold displayed. | ✅ Works as expected | Refer to Screenshot 6 | Filtering logic confirmed. |
+| **7** | Filter songs by play count (no matches) | **Play Count:** 10,000,000,000 | Message: "No songs found with more than X plays." | ✅ Works as expected | Refer to Screenshot 7 | Correctly identifies no matches. |
+| **8** | Play an existing song | **Title:** "Yellow" | Message: "Playing: Yellow by Coldplay"; play count incremented by 1. | ✅ Works as expected | Refer to Screenshot 8 | Play count increments successfully. |
+| **9** | Play a non-existing song | **Title:** "Die With A Smile" | Message: "Song not found in the playlist." | ✅ Works as expected | Refer to Screenshot 9 | Graceful handling of invalid input. |
+| **10** | Exit the application | **Choice:** 6 | Message: "Exiting the application. Goodbye!" | ✅ Works as expected | Refer to Screenshot 10 | Application exits safely. |
 
 ---
 ### **Screenshot 1️⃣**    
