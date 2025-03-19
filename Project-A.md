@@ -1,4 +1,4 @@
-# 📖 Project A – Playlist (25%)  
+# 🎶 Project A – Playlist (25%)  
 
 This project is about building a Java console app that works like a basic music streaming service. It lets users manage a list of songs—adding, removing, displaying or filtering them based on how often they've been played.  
 
@@ -9,7 +9,7 @@ This project is about building a Java console app that works like a basic music 
 
 ---
 
-## 🏆 Design  
+## 🎨 Design  
 
 <details>
 <summary><b>📌  Use-Case Diagram 🔽</b></summary> 
@@ -51,7 +51,7 @@ Below is a description of use cases for the playlist.
 </details>
 
 ---
-## 🏆 Development  
+## 🖥 Development  
 
 <details>
 
@@ -70,7 +70,7 @@ Below is a description of use cases for the playlist.
 </details>
 
 ---
-## 🏆 Testing  
+## 🔍 Testing  
 
 <details>
 <summary><b>📌  Unit testing 🔽</b></summary>
@@ -227,4 +227,4 @@ Below is a description of use cases for the playlist.
 
 ---
 
-## 🏆 Evaluation
+## 📋 Evaluation
