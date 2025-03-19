@@ -54,7 +54,17 @@ Below is a description of use cases for the playlist.
 ## 🏆 Development  
 
 <details>
-<summary><b>📌  Video 🔽</b></summary> 
+
+<summary><b>📌  Video 🔽</b></summary>
+
+
+<summary><b>📌  Screenshot Gallery 🔽</b></summary>
+
+
+
+
+
+
 
 
 </details>
