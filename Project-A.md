@@ -1,6 +1,6 @@
 # 📖 Project A – Playlist (25%)  
 
-This logbook documents **five weeks of exercises**, each contributing **5%** towards the total **25%** assessment. The exercises cover **Object-Oriented Programming (OOP)** concepts, including **input/output, iteration, selection, classes, objects, data structures, and collections**.  
+This project is about building a Java console app that works like a basic music streaming service. It lets users manage a list of songs—adding, removing, displaying or filtering them based on how often they've been played.  
 
 > **🎯 Learning Outcomes (LO):**  
 ✅ **LO2** - Construct logically and syntactically correct programs by utilising appropriate programming constructs, notations and conventions  
@@ -54,16 +54,8 @@ Below is a description of use cases for the playlist.
 ## 🏆 Development  
 
 <details>
-<summary><b>📌  Use-Case Diagram 🔽</b></summary>
+<summary><b>📌  Video 🔽</b></summary> 
 
-
-### **Task 1️⃣**  
-📂 **File:** `Main.java`  
-✍ **Task:** Added a line of code to output "Hello World!".  
-
-| 📷 Screenshot Evidence |
-|------------------------|
-| ![week1-1](https://github.com/user-attachments/assets/360482c8-3182-42f8-9f9b-a5f49ae174d4) |
 
 </details>
 
@@ -72,13 +64,6 @@ Below is a description of use cases for the playlist.
 
 <details>
 <summary><b>📌  Unit testing 🔽</b></summary>
-
-
-### **Task 1️⃣**    
-
-| ![testsong](https://github.com/user-attachments/assets/e1325cef-097b-4891-a0a5-f042c2053770) |
-
----
 
 ### **Test song creation** 
 
@@ -104,29 +89,31 @@ Below is a description of use cases for the playlist.
 
 ---
 
-### **Test song creation** 
-
-| ![Screenshot 2025-03-17 111303](https://github.com/user-attachments/assets/092eca56-aa6d-4e38-8376-087e9ae69c36) |
-
----
+### **Test add songs** 
 
 | ![Screenshot 2025-03-17 111434](https://github.com/user-attachments/assets/dcd39097-9429-4c56-9bd2-59a612744056) |
 
 ---
 
-### **Test add song** 
+### **Test remove song** 
 
 | ![Screenshot 2025-03-17 111538](https://github.com/user-attachments/assets/d857d7a2-5933-46d5-aa3b-d73edc1d30a5) |
 
 ---
 
-### **Test remove song** 
+### **Test filter songs by playcount** 
 
 | ![Screenshot 2025-03-17 111642](https://github.com/user-attachments/assets/218ae5d2-215e-4189-a6a0-2888083cf3e9) |
 
+### **Test playlist empty**
+
 | ![Screenshot 2025-03-17 111742](https://github.com/user-attachments/assets/bb535688-750e-456a-879a-897c810e9d93) |
 
+### **Overall screenshots in IDEA environment**
 
+![testsong](https://github.com/user-attachments/assets/e1325cef-097b-4891-a0a5-f042c2053770) 
+
+![Screenshot 2025-03-17 111303](https://github.com/user-attachments/assets/092eca56-aa6d-4e38-8376-087e9ae69c36)
 
 </details>
 
@@ -229,3 +216,5 @@ Below is a description of use cases for the playlist.
 </details>
 
 ---
+
+## 🏆 Evaluation
