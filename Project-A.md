@@ -3,7 +3,7 @@
 This project involves building a **Java console application** that functions like a **basic music streaming service.** It allows users to manage a list of songs, enabling them to **add, remove, display or filter** them based on how often they've been played.  
  
 
-| 🎯 **Learning Outcome** | **Description** |  
+| 🎯 **Learning Outcome** | 🖊️ **Description** |  
 |----------------------|-----------------|  
 | ✅ **LO2** | Construct logically and syntactically correct programs by utilizing appropriate programming constructs, notations and conventions. |  
 | ✅ **LO3** | Demonstrate systematic testing of programmed solutions to identify and correct syntax, semantic and logical errors. |  
