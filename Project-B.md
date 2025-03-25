@@ -37,6 +37,33 @@ The **Use-Case Diagram** visually represents how users interact with the playlis
 
 &nbsp;  
 
+{| class="wikitable"
+|+ Use Case Table for Student Performance Management System
+|-
+! Use Case Name !! Primary Actor !! Brief Description !! Preconditions !! Postconditions
+|-
+| **➕ Add Student** || Admin || Allows the admin to add a new student to the system. || The system is initialized. || 🎓 The new student is added to the system.
+|-
+| **✏️ Edit Student** || Admin || Enables the admin to edit the details of an existing student. || The student exists in the system. || 📋 The student's details are updated in the system.
+|-
+| **❌ Delete Student** || Admin || Allows the admin to delete a student from the system. || The student exists in the system. || 🗑️ The student is removed from the system.
+|-
+| **➕ Add Module** || Admin || Allows the admin to add a new module to the system. || The system is initialized. || 📘 The new module is added to the system.
+|-
+| **✏️ Edit Module** || Admin || Enables the admin to edit the details of an existing module. || The module exists in the system. || 📝 The module's details are updated in the system.
+|-
+| **❌ Delete Module** || Admin || Allows the admin to delete a module from the system. || The module exists in the system. || 🗑️ The module is removed from the system.
+|-
+| **📝 Input Student Marks** || Admin || Allows the admin to input marks for students in a specific module. || The student and module exist in the system. || 📊 The student's marks are recorded in the system.
+|-
+| **✏️ Update Student Marks** || Admin || Enables the admin to update the marks of students. || The student and module exist in the system. || 🔄 The student's marks are updated in the system.
+|-
+| **📊 Display Student Grades** || Admin || Displays the grades of students based on their marks. || The student marks are recorded in the system. || 🎓 The grades of students are displayed.
+|-
+| **📈 Calculate Module Statistics** || Admin || Calculates mean, minimum and maximum marks for a specific module. || The marks for the module are recorded in the system. || 📊 The calculated statistics (mean, min, and max marks) are displayed.
+|-
+| **📊 Display Grade Profile** || Student || Displays the grade profile (percentage of students achieving each grade). || The grades of all students in the module are recorded. || 📉 The grade profile is displayed with percentage breakdown by grade category (e.g., A, B, etc.).
+|}
 
 
 </details>  
