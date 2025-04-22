@@ -97,7 +97,7 @@ The **UML-Class Diagram** provides a **structural view** of the student module s
 ---
 ## 🔍 Testing  
 
-The **Testing** section evaluates the **functionality and reliability** of the playlist application. It includes **unit tests and black-box testing** with **screenshots of results.**  
+The **Testing** section evaluates the **functionality and reliability** of the Student Performance application. It includes **unit tests and black-box testing** with **screenshots of results.**  
 
 ---
 
@@ -199,11 +199,20 @@ Black-box testing evaluates the **system’s functionality without looking at th
 
 | 🆂 Test No | 📝 Proposed Test | 🎤 Data Entered | ✅ Expected Result | 🎯 Actual Result | 🖼️ Evidence | 🗒️ Comments |
 |-----------|-----------------|----------------|--------------------|----------------|------------|----------|
-| **1** | Add a new song | **Title:** "Summertime Sadness" <br> **Artist:** "Lana Del Rey" <br> **Play Count:** 1,796,611,957 | Song added successfully to the playlist. | ✅ Works as expected | Refer to Screenshot 1 | Adding songs functions correctly. |
-| **2** | Remove an existing song | **Title:** "Closer" | Message: "Song 'Closer' removed successfully." | ✅ Works as expected | Refer to Screenshot 2 | Song removal tested and confirmed. |
-| **3** | Remove a non-existing song | **Title:** "Die With A Smile" | Message: "Song not found in the playlist." | ✅ Works as expected | Refer to Screenshot 3 | Case-sensitive removal handled well. |
-| **4** | Print all songs when playlist is populated | - | All song details displayed. | ✅ Works as expected | Refer to Screenshot 4 | Playlist displays properly. |
-| **5** | Print all songs when playlist is empty | - | Message: "No songs in the playlist." | ✅ Works as expected | Refer to Screenshot 5 | Empty playlist handled correctly. |
+| **1** | Add a new student | **Student ID:** 100190242 <br> **Name:** Sarah | "Student added successfully!" | ✅ Works as expected | Refer to Screenshot 1 | Adding students functions correctly. |
+| **2** | Add a new module | **Module Code:** SWE4306 <br> **Module Name:** Game Development | "Module added successfully!" | ✅ Works as expected | Refer to Screenshot 2 | Modules added correctly. |
+| **3** | Remove an existing student | **Student ID:** 100190217 | "Student removed successfully!" | ✅ Works as expected | Refer to Screenshot 3 | Removing students works properly. |
+| **4** | Remove a non-existing student | **Student ID:** 999999999 | "Student not found!" | ✅ Works as expected | Refer to Screenshot 4 | Handles non-existing students gracefully. |
+| **5** | Input marks for a student | **Student ID:** 100190221 (Diana) <br> **Module Code:** COM4301 (Maths For Computing) <br> **Mark:** 85 | "Mark has been added/updated successfully!" | ✅ Works as expected | Refer to Screenshot 5 | Adding marks works correctly. |
+| **6** | Update an existing mark | **Student ID:** 100190221 (Diana) <br> **Module Code:** COM4301 (Maths For Computing) <br> **Mark:** 90 | "This student already has a mark for this module. Do you want to update the mark? (yes/no): Yes\nMark updated successfully!" | ✅ Works as expected | Refer to Screenshot 6 | Updates marks after user confirmation. |
+| **7** | Display all students | - | A list of all students with their IDs and names (e.g., 100190217: Javeria, 100190218: Alice) is displayed. | ✅ Works as expected | Refer to Screenshot 7 | Displays students as intended. |
+| **8** | Display grades for a module | Select Display Grades → **Module Code:** COM4301 | Grade details for each student (e.g., "Student: Diana <br> Mark: 90 <br> Grade: A (First Class)") displayed. | ✅ Works as expected | Refer to Screenshot 8 | Grade calculation and display are correct. |
+| **9** | View module statistics | Select View Module Statistics → **Module Code:** SWE4304 (Databases) | "Module: Databases <br> Mean Mark: 75.00 <br> Minimum Mark: 50 <br> Maximum Mark: 100" | ✅ Works as expected | Refer to Screenshot 9 | Statistics calculated and displayed properly. |
+| **10** | View grade profile | Select Display Grade Profile → **Module Code:** COM4302 (CS Fundamentals) | "A (First Class): 33.33% (1 student), D (Third Class): 33.33% (1 student)" | ✅ Works as expected | Refer to Screenshot 10 | Grade profile percentages are calculated accurately. |
+| **11** | Add invalid marks | **Student ID:** 100190240 (William) <br> **Module Code:** SWE4305 (OO Programming) <br> **Mark:** -10 | "Error: Marks should be between 0 and 100." | ✅ Works as expected | Refer to Screenshot 11 | Handles invalid mark inputs correctly. |
+| **12** | Delete a module | **Module Code:** SWE4303 (Computing Infrastructure) | "Module removed successfully!" | ✅ Works as expected | Refer to Screenshot 12 | Module deletion tested and confirmed. |
+| **13** | Print all modules | - | A list of all modules with their codes and names (e.g., COM4301: Maths For Computing, COM4302: CS Fundamentals). | ✅ Works as expected | Refer to Screenshot 13 | Modules are displayed properly. |
+| **14** | Exit the application | Select Exit | "Exiting the system. Goodbye!" | ✅ Works as expected | Refer to Screenshot 14 | Application exits cleanly and safely. |
 
 ---  
 
@@ -236,3 +245,11 @@ Black-box testing evaluates the **system’s functionality without looking at th
 ---
 
 ## 📋 Evaluation
+
+The evaluation section explores **potential limitations** of the playlist application and suggests **useful extensions**, providing **justifications** for their importance to the user experience.  
+
+---
+<details>  
+<summary><b>📌 Discussion 🔽</b></summary>  
+
+</details>  
