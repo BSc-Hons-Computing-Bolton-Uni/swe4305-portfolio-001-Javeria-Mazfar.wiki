@@ -1,6 +1,6 @@
-# 🎶 **Project B – Student Performance** (35%)   
+# 🎓 **Project B – Student Performance** (35%)   
 
-This project involves building a **Java console application** that functions like a **basic music streaming service.** It allows users to manage a list of songs, enabling them to **add, remove, display or filter** them based on how often they've been played.  
+This project focuses on designing a **Java console application** to help manage **student grades and marks** for university modules. It allows users to **track student performance**, input and update marks and calculate grades automatically. The system is built with **object-oriented principles**, ensuring smooth data handling and a structured approach to managing student records.
  
 
 | 🎯 **Learning Outcome** | 🖊️ **Description** |  
@@ -13,7 +13,7 @@ This project involves building a **Java console application** that functions lik
 
 ## 🎨 Design  
 
-The design section provides a **visual overview** of the playlist application, including **use-case interactions** and **system structure** using UML diagrams.  
+The design section provides a **visual overview** of the Student Performance application, including **use-case interactions** and **system structure** using UML diagrams.  
 
 ---
 
