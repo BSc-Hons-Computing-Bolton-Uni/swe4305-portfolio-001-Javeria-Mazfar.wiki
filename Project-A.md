@@ -70,6 +70,9 @@ The **UML-Class Diagram** provides a **structural view** of the playlist system.
 
 ## 🖥 Development  
 
+The development section provides an **implementation overview** of the playlist application, demonstrating its **functionality** through videos and screenshots that showcase key features and system behavior.
+
+---
 <details>
 
 <summary><b>📌  Video 🔽</b></summary>
