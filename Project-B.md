@@ -253,85 +253,85 @@ Black-box testing evaluates the **system’s functionality without looking at th
 
 | 📷 **Test Case 1 - Add a new student** |
 |------------------------|  
-| ![Screenshot 2025-03-17 112527](https://github.com/user-attachments/assets/ee97af08-89c7-45a9-94c6-dbcf2ba5499e) |  
+| ![Screenshot 2025-04-22 211907](https://github.com/user-attachments/assets/816cf28c-1091-4f8c-8521-891d2755f691) |  
 
 ---  
 
 | 📷 **Test Case 2 - Add a new module** |
 |------------------------|  
-| ![Screenshot 2025-03-17 112925](https://github.com/user-attachments/assets/a08e5f5b-35fb-4b23-b25c-950821122d50) |  
+| ![Screenshot 2025-04-22 212253](https://github.com/user-attachments/assets/7997edcb-9011-4371-9df7-3bee98c291a4) |  
 
 ---  
 
 | 📷 **Test Case 3 - Remove an existing student** |
 |------------------------|  
-| ![Screenshot 2025-03-17 113144](https://github.com/user-attachments/assets/f1550a06-ec36-4f91-8021-cfccab322819) |  
+| ![Screenshot 2025-04-22 212451](https://github.com/user-attachments/assets/b0050bf1-6411-412c-85a5-57a488a2e373) |  
 
 ---  
 
 | 📷 **Test Case 4 - Remove a non-existing student** |
 |------------------------|  
-| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+| ![Screenshot 2025-04-22 212659](https://github.com/user-attachments/assets/0f79b43e-5b15-4b2c-92a9-57474a2e5aad) |  
 
 ---
 
 | 📷 **Test Case 5 - Input marks for a student** |
 |------------------------|  
-| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+| ![Screenshot 2025-04-22 213746](https://github.com/user-attachments/assets/f80d3b0e-e11f-404c-9a98-4cb9bbed9494) |  
 
 ---
 
 | 📷 **Test Case 6 - Update an existing mark** |
 |------------------------|  
-| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+| ![Screenshot 2025-04-22 214023](https://github.com/user-attachments/assets/3df0d4f8-919c-4a56-a99c-2f29a9c76a79) |  
 
 ---
 
 | 📷 **Test Case 7 - Display all students** |
 |------------------------|  
-| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+| ![Screenshot 2025-04-22 215448](https://github.com/user-attachments/assets/6fc728e5-4633-4723-82d1-173183fd53a1) |  
 
 ---
 
 | 📷 **Test Case 8 - Display grades for a module** |
 |------------------------|  
-| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+| ![Screenshot 2025-04-22 220406](https://github.com/user-attachments/assets/2bf20230-9210-450a-8b63-0403969d55a5) |  
 
 ---
 
 | 📷 **Test Case 9 - View module statistics** |
 |------------------------|  
-| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+| ![Screenshot 2025-04-22 221038](https://github.com/user-attachments/assets/b1cb26f8-2bb6-4663-a961-3bcbf58dea03) |  
 
 ---
 
 | 📷 **Test Case 10 - View grade profile** |
 |------------------------|  
-| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+| ![Screenshot 2025-04-22 221550](https://github.com/user-attachments/assets/b4dc2ed0-0f8d-429c-9c3c-245eb993381e) |  
 
 ---
 
 | 📷 **Test Case 11 - Add invalid marks** |
 |------------------------|  
-| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+| ![Screenshot 2025-04-22 221845](https://github.com/user-attachments/assets/c33208ce-364e-4928-a079-765ba94dc60b) |  
 
 ---
 
 | 📷 **Test Case 12 - Delete a module** |
 |------------------------|  
-| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+| ![Screenshot 2025-04-22 222103](https://github.com/user-attachments/assets/b8e8e70e-b76c-4854-8aab-0dad9ed24b22) |  
 
 ---
 
 | 📷 **Test Case 13 - Print all modules** |
 |------------------------|  
-| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+| ![Screenshot 2025-04-22 222723](https://github.com/user-attachments/assets/92f8b320-09a6-4487-b861-6506bc39d8f2) |  
 
 ---
 
 | 📷 **Test Case 14 - Exit the application** |
 |------------------------|  
-| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) | 
+| ![Screenshot 2025-04-22 223000](https://github.com/user-attachments/assets/ba008bb9-92bc-46f6-8fbd-bf05fdb9b209) | 
 
 </details>  
 
