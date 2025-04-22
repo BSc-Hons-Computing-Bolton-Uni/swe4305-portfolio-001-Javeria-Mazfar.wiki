@@ -22,11 +22,12 @@ The design section provides a **visual overview** of the Student Performance app
 
 &nbsp;  
 
-The **Use-Case Diagram** visually represents how users interact with the playlist application. It **illustrates key functionalities** such as adding songs, removing songs, viewing playlists and filtering by play count.  
+The **Use-Case Diagram** visually represents how users interact with the **Student Marks and Grades Management System**. It **illustrates key functionalities** such as **managing students, managing modules, managing student marks, calculating grades, calculating module statistics and displaying grade profiles**.  
+ 
 
 | 📷 **Use-Case Diagram** |
 |------------------------|
-| ![projectA drawio](https://github.com/user-attachments/assets/ab6bae74-b2b9-469b-8fc5-afcd2e9bfcba) |
+| ![project-b drawio (1)](https://github.com/user-attachments/assets/351c4534-7356-4584-811a-eb2b90212511) |
 
 </details>  
 
@@ -64,11 +65,12 @@ Below is a **detailed breakdown** of each use case, describing **what happens in
 
 &nbsp;  
 
-The **UML-Class Diagram** provides a **structural view** of the playlist system. It **shows the relationships** between classes like Song, Playlist and their interactions.  
+The **UML-Class Diagram** provides a **structural view** of the student module system. It **shows the relationships** between classes like **Student, Module, Mark and GradeCalculator**, illustrating their interactions and dependencies.  
+  
 
 | 📷 **UML-Class Diagram** |
 |------------------------|
-| ![projectA-uml](https://github.com/user-attachments/assets/44fff9ac-2cfc-4697-a9bf-31ecc17d706b) |
+| ![projectB-uml](https://github.com/user-attachments/assets/7d92cb58-df13-4a04-a200-316f04eb621a) |
 
 </details>  
 
