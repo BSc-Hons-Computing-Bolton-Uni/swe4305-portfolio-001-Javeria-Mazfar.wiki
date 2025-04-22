@@ -108,68 +108,99 @@ The **Testing** section evaluates the **functionality and reliability** of the S
 
 Unit testing ensures that **individual components of the playlist application work as expected.** The following tests verify song creation, play functionality, filtering and edge cases.  
 
-### **🎵 Test Song Creation**  
+### **🎓 Test Student Creation**  
 
-| ✅ - **Verifies that a song object is correctly created with a title, artist and initial play count.** |
+| ✅ - **Verifies that a student object is correctly created with an ID and name.** |  
 |------------------------|  
-| ![Screenshot 2025-03-17 110410](https://github.com/user-attachments/assets/0cbbe979-d58d-42d2-bbb0-088da7f68dcc) |  
+| ![Screenshot](https://github.com/user-attachments/assets/example1.png) |  
 
 ---  
 
-### **▶️ Test Play Method**   
+### **📚 Test Module Creation**  
 
-| 🔄 - **Ensures that playing a song correctly increments its play count.** |
+| 🎯 - **Ensures that a module object is correctly created with a module code and name.** |  
 |------------------------|  
-| ![Screenshot 2025-03-17 110636](https://github.com/user-attachments/assets/5ac27cc2-a503-4c8d-ae7a-e04db22fdd3b) |  
+| ![Screenshot](https://github.com/user-attachments/assets/example2.png) |  
 
 ---  
 
-### **🔢 Test Play Count**   
+### **📝 Test Add or Update Student Mark**  
 
-| 📊 - **Verifies that the play count is correctly stored and retrieved for a song.** |
+| ✏️ - **Verifies that student marks are correctly added and updated.** |  
 |------------------------|  
-| ![Screenshot 2025-03-17 110748](https://github.com/user-attachments/assets/59632eb8-cc2d-4906-ab06-6ff0053f464a) |  
+| ![Screenshot](https://github.com/user-attachments/assets/example3.png) |  
 
 ---  
 
-### **🚫 Test Set Negative Play Count**   
+### **📊 Test Calculate Mean Mark**  
 
-| ❌ - **Ensures that setting a negative play count is prevented.** |
+| 🔢 - **Checks that the mean mark is correctly calculated across students.** |  
 |------------------------|  
-| ![Screenshot 2025-03-17 110926](https://github.com/user-attachments/assets/7693f810-857e-4d16-9d97-aa54e205811d) |  
+| ![Screenshot](https://github.com/user-attachments/assets/example4.png) |  
 
 ---  
 
-### **➕ Test Add Songs**   
+### **📉 Test Calculate Minimum & Maximum Marks**  
 
-| 🎶 - **Verifies that new songs can be added to the playlist.** |
+| 📈 - **Ensures that the system correctly determines the lowest and highest marks for a module.** |  
 |------------------------|  
-| ![Screenshot 2025-03-17 111434](https://github.com/user-attachments/assets/dcd39097-9429-4c56-9bd2-59a612744056) |  
+| ![Screenshot](https://github.com/user-attachments/assets/example5.png) |  
 
 ---  
 
-### **❌ Test Remove Song**   
+### **🎯 Test Grade Calculation**  
 
-| 🗑️ - **Ensures that a song can be successfully removed from the playlist.** |
+| 🏆 - **Verifies that marks are correctly classified into grades.** |  
 |------------------------|  
-| ![Screenshot 2025-03-17 111538](https://github.com/user-attachments/assets/d857d7a2-5933-46d5-aa3b-d73edc1d30a5) |  
+| ![Screenshot](https://github.com/user-attachments/assets/example6.png) |  
 
 ---  
 
-### **🔍 Test Filter Songs by Play Count**   
+### **📈 Test Grade Profile Calculation**  
 
-| 📈 - **Verifies that only songs with a play count above a certain threshold are returned.** |
+| 🎭 - **Ensures that the grade profile correctly summarizes the percentage of students in each grade category.** |  
 |------------------------|  
-| ![Screenshot 2025-03-17 111642](https://github.com/user-attachments/assets/218ae5d2-215e-4189-a6a0-2888083cf3e9) |  
+| ![Screenshot](https://github.com/user-attachments/assets/example7.png) |  
 
 ---  
 
-### **📭 Test Playlist Empty**  
+### **🔍 Test Find Student**  
 
-| ⚠️ - **Ensures the application handles an empty playlist correctly.** |
+| 🏷️ - **Checks that students can be correctly retrieved using their ID.** |  
 |------------------------|  
-| ![Screenshot 2025-03-17 111742](https://github.com/user-attachments/assets/bb535688-750e-456a-879a-897c810e9d93) |  
+| ![Screenshot](https://github.com/user-attachments/assets/example8.png) |  
 
+---  
+
+### **🔍 Test Find Module**  
+
+| 🏷️ - **Checks that modules can be correctly retrieved using their module code.** |  
+|------------------------|  
+| ![Screenshot](https://github.com/user-attachments/assets/example9.png) |  
+
+---  
+
+### **🚫 Test Invalid Marks Handling**  
+
+| ❌ - **Ensures that marks outside the valid range (0-100) are prevented.** |  
+|------------------------|  
+| ![Screenshot](https://github.com/user-attachments/assets/example10.png) |  
+
+---
+
+### **🗑️ Test Delete Module**  
+
+| 🔄 - **Verifies that modules can be successfully removed from the system.** |  
+|------------------------|  
+| ![Screenshot](https://github.com/user-attachments/assets/example11.png) |  
+
+---  
+
+### **📭 Test Empty Student List**  
+
+| ⚠️ - **Ensures the system handles an empty student list correctly.** |  
+|------------------------|  
+| ![Screenshot](https://github.com/user-attachments/assets/example12.png) |  
 ---  
 
 ### 🎨 **Overall Screenshots in IDE**  
