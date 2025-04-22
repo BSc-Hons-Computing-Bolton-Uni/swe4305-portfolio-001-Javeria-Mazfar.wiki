@@ -106,7 +106,8 @@ The **Testing** section evaluates the **functionality and reliability** of the S
 
 &nbsp;  
 
-Unit testing ensures that **individual components of the playlist application work as expected.** The following tests verify song creation, play functionality, filtering and edge cases.  
+
+Unit testing ensures that **individual components of the student marks and grades system function correctly.** The following tests validate student and module creation, grade calculation, statistics generation and edge case handling.  
 
 ### **🎓 Test Student Creation**  
 
@@ -250,27 +251,87 @@ Black-box testing evaluates the **system’s functionality without looking at th
 
 ### 📸 **Black-Box Testing Screenshots**  
 
-| 📷 **Test Case 1 - Add a new song** |
+| 📷 **Test Case 1 - Add a new student** |
 |------------------------|  
 | ![Screenshot 2025-03-17 112527](https://github.com/user-attachments/assets/ee97af08-89c7-45a9-94c6-dbcf2ba5499e) |  
 
 ---  
 
-| 📷 **Test Case 2 - Remove an existing song** |
+| 📷 **Test Case 2 - Add a new module** |
 |------------------------|  
 | ![Screenshot 2025-03-17 112925](https://github.com/user-attachments/assets/a08e5f5b-35fb-4b23-b25c-950821122d50) |  
 
 ---  
 
-| 📷 **Test Case 3 - Remove a non-existing song** |
+| 📷 **Test Case 3 - Remove an existing student** |
 |------------------------|  
 | ![Screenshot 2025-03-17 113144](https://github.com/user-attachments/assets/f1550a06-ec36-4f91-8021-cfccab322819) |  
 
 ---  
 
-| 📷 **Test Case 4 - Print all songs when playlist is populated** |
+| 📷 **Test Case 4 - Remove a non-existing student** |
 |------------------------|  
 | ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+
+---
+
+| 📷 **Test Case 5 - Input marks for a student** |
+|------------------------|  
+| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+
+---
+
+| 📷 **Test Case 6 - Update an existing mark** |
+|------------------------|  
+| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+
+---
+
+| 📷 **Test Case 7 - Display all students** |
+|------------------------|  
+| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+
+---
+
+| 📷 **Test Case 8 - Display grades for a module** |
+|------------------------|  
+| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+
+---
+
+| 📷 **Test Case 9 - View module statistics** |
+|------------------------|  
+| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+
+---
+
+| 📷 **Test Case 10 - View grade profile** |
+|------------------------|  
+| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+
+---
+
+| 📷 **Test Case 11 - Add invalid marks** |
+|------------------------|  
+| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+
+---
+
+| 📷 **Test Case 12 - Delete a module** |
+|------------------------|  
+| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+
+---
+
+| 📷 **Test Case 13 - Print all modules** |
+|------------------------|  
+| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+
+---
+
+| 📷 **Test Case 14 - Exit the application** |
+|------------------------|  
+| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) | 
 
 </details>  
 
