@@ -230,3 +230,12 @@ Black-box testing evaluates the **system’s functionality without looking at th
 
 ## 📋 Evaluation
 
+The evaluation section explores **potential limitations** of the playlist application and suggests **useful extensions**, providing **justifications** for their importance to the user experience.  
+
+---
+<details>  
+<summary><b>📌 Discussion 🔽</b></summary>  
+
+</details>  
+
+
