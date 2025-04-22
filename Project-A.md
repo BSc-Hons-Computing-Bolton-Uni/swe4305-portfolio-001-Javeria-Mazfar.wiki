@@ -197,7 +197,11 @@ Black-box testing evaluates the **system’s functionality without looking at th
 | **3** | Remove a non-existing song | **Title:** "Die With A Smile" | Message: "Song not found in the playlist." | ✅ Works as expected | Refer to Screenshot 3 | Case-sensitive removal handled well. |
 | **4** | Print all songs when playlist is populated | - | All song details displayed. | ✅ Works as expected | Refer to Screenshot 4 | Playlist displays properly. |
 | **5** | Print all songs when playlist is empty | - | Message: "No songs in the playlist." | ✅ Works as expected | Refer to Screenshot 5 | Empty playlist handled correctly. |
-
+| **6** | Filter songs by play count (matching songs) | **Play Count:** 3,500,000,000 | Songs with play count above threshold displayed. | ✅ Works as expected | Refer to Screenshot 6 | Filtering logic confirmed. |
+| **7** | Filter songs by play count (no matches) | **Play Count:** 10,000,000,000 | Message: "No songs found with more than X plays." | ✅ Works as expected | Refer to Screenshot 7 | Correctly identifies no matches. |
+| **8** | Play an existing song | **Title:** "Yellow" | Message: "Playing: Yellow by Coldplay"; play count incremented by 1. | ✅ Works as expected | Refer to Screenshot 8 | Play count increments successfully. |
+| **9** | Play a non-existing song | **Title:** "Die With A Smile" | Message: "Song not found in the playlist." | ✅ Works as expected | Refer to Screenshot 9 | Graceful handling of invalid input. |
+| **10** | Exit the application | **Choice:** 6 | Message: "Exiting the application. Goodbye!" | ✅ Works as expected | Refer to Screenshot 10 | Application exits safely. |
 ---  
 
 ### 📸 **Black-Box Testing Screenshots**  
@@ -223,6 +227,41 @@ Black-box testing evaluates the **system’s functionality without looking at th
 | 📷 **Test Case 4 - Print all songs when playlist is populated** |
 |------------------------|  
 | ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+
+---
+
+| 📷 **Test Case 5 - Print all songs when playlist is empty** |
+|------------------------|  
+| ![Screenshot 2025-03-17 113334](https://github.com/user-attachments/assets/3266d1a4-9ece-4453-b519-fc879c3249c1) |  
+
+---
+
+| 📷 **Test Case 6 - Filter songs by play count (matching songs)** |
+|------------------------|  
+| ![Screenshot 2025-04-22 151956](https://github.com/user-attachments/assets/bb0740c2-3281-4dea-9239-9db8a43c34af) | 
+ 
+---
+
+| 📷 **Test Case 7 - Filter songs by play count (no matches)** |
+|------------------------|  
+| ![Screenshot 2025-04-22 152428](https://github.com/user-attachments/assets/9926c05b-48a9-47b3-9a35-d064e7853389) |  
+
+---
+
+| 📷 **Test Case 8 - Play an existing song** |
+|------------------------|  
+| ![Screenshot 2025-04-22 152746](https://github.com/user-attachments/assets/25468eb5-a6e6-4ba2-a231-802ed9f90e18) |  
+
+---
+
+| 📷 **Test Case 9 - Play a non-existing song** |
+|------------------------|  
+| ![Screenshot 2025-04-22 153015](https://github.com/user-attachments/assets/1133c975-d438-4e10-8bdb-e7d4785bb4ab) |  
+
+---
+| 📷 **Test Case 10 - Exit the application** |
+|------------------------|  
+| ![Screenshot 2025-04-22 153217](https://github.com/user-attachments/assets/668d69d5-a5a7-4a66-bfc6-38a24c25363c) |  
 
 </details>  
 
