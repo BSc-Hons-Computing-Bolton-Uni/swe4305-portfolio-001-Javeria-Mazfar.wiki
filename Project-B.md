@@ -112,7 +112,7 @@ Unit testing ensures that **individual components of the playlist application wo
 
 | ✅ - **Verifies that a student object is correctly created with an ID and name.** |  
 |------------------------|  
-| ![Screenshot](https://github.com/user-attachments/assets/example1.png) |  
+| ![Screenshot 2025-04-22 174114](https://github.com/user-attachments/assets/ade6c386-292b-437c-ba07-bd2a71f31f29) |  
 
 ---  
 
@@ -120,7 +120,7 @@ Unit testing ensures that **individual components of the playlist application wo
 
 | 🎯 - **Ensures that a module object is correctly created with a module code and name.** |  
 |------------------------|  
-| ![Screenshot](https://github.com/user-attachments/assets/example2.png) |  
+| ![Screenshot 2025-04-22 174644](https://github.com/user-attachments/assets/dcf68a05-5ba9-4dee-a6ce-d0dc7420b00a) |  
 
 ---  
 
@@ -128,7 +128,7 @@ Unit testing ensures that **individual components of the playlist application wo
 
 | ✏️ - **Verifies that student marks are correctly added and updated.** |  
 |------------------------|  
-| ![Screenshot](https://github.com/user-attachments/assets/example3.png) |  
+| ![Screenshot 2025-04-22 175124](https://github.com/user-attachments/assets/ccdff6c5-3c99-4ce8-bd3d-03266f64f77a) |  
 
 ---  
 
@@ -136,7 +136,7 @@ Unit testing ensures that **individual components of the playlist application wo
 
 | 🔢 - **Checks that the mean mark is correctly calculated across students.** |  
 |------------------------|  
-| ![Screenshot](https://github.com/user-attachments/assets/example4.png) |  
+| ![Screenshot 2025-04-22 175412](https://github.com/user-attachments/assets/fa3a5c63-ce0e-4e9d-a54e-7f2305ff4e9d) |  
 
 ---  
 
@@ -144,7 +144,7 @@ Unit testing ensures that **individual components of the playlist application wo
 
 | 📈 - **Ensures that the system correctly determines the lowest and highest marks for a module.** |  
 |------------------------|  
-| ![Screenshot](https://github.com/user-attachments/assets/example5.png) |  
+| ![Screenshot 2025-04-22 175853](https://github.com/user-attachments/assets/5c287633-b9c5-45d4-8ab8-e268748b9a8c) |  
 
 ---  
 
@@ -152,7 +152,7 @@ Unit testing ensures that **individual components of the playlist application wo
 
 | 🏆 - **Verifies that marks are correctly classified into grades.** |  
 |------------------------|  
-| ![Screenshot](https://github.com/user-attachments/assets/example6.png) |  
+| ![Screenshot 2025-04-22 180300](https://github.com/user-attachments/assets/0ac78f8a-1137-49c4-940f-23cbdd79fda9) |  
 
 ---  
 
@@ -160,7 +160,7 @@ Unit testing ensures that **individual components of the playlist application wo
 
 | 🎭 - **Ensures that the grade profile correctly summarizes the percentage of students in each grade category.** |  
 |------------------------|  
-| ![Screenshot](https://github.com/user-attachments/assets/example7.png) |  
+| ![Screenshot 2025-04-22 180629](https://github.com/user-attachments/assets/6da3f8f9-104f-4023-9108-7cfc10c3c854) |  
 
 ---  
 
@@ -168,7 +168,7 @@ Unit testing ensures that **individual components of the playlist application wo
 
 | 🏷️ - **Checks that students can be correctly retrieved using their ID.** |  
 |------------------------|  
-| ![Screenshot](https://github.com/user-attachments/assets/example8.png) |  
+| ![Screenshot 2025-04-22 181312](https://github.com/user-attachments/assets/1f61645a-f49e-4d79-a198-636b1650e56c) |  
 
 ---  
 
@@ -176,7 +176,7 @@ Unit testing ensures that **individual components of the playlist application wo
 
 | 🏷️ - **Checks that modules can be correctly retrieved using their module code.** |  
 |------------------------|  
-| ![Screenshot](https://github.com/user-attachments/assets/example9.png) |  
+| ![Screenshot 2025-04-22 181647](https://github.com/user-attachments/assets/8c05bf67-d027-4a04-acee-49d556546e22) |  
 
 ---  
 
@@ -184,7 +184,7 @@ Unit testing ensures that **individual components of the playlist application wo
 
 | ❌ - **Ensures that marks outside the valid range (0-100) are prevented.** |  
 |------------------------|  
-| ![Screenshot](https://github.com/user-attachments/assets/example10.png) |  
+| ![Screenshot 2025-04-22 184611](https://github.com/user-attachments/assets/00be0a39-937c-4a6c-acbf-a4a0333bcf4d) |  
 
 ---
 
@@ -192,7 +192,7 @@ Unit testing ensures that **individual components of the playlist application wo
 
 | 🔄 - **Verifies that modules can be successfully removed from the system.** |  
 |------------------------|  
-| ![Screenshot](https://github.com/user-attachments/assets/example11.png) |  
+| ![Screenshot 2025-04-22 185131](https://github.com/user-attachments/assets/4f05b218-6991-446b-8b1a-acb998188115) |  
 
 ---  
 
@@ -200,7 +200,8 @@ Unit testing ensures that **individual components of the playlist application wo
 
 | ⚠️ - **Ensures the system handles an empty student list correctly.** |  
 |------------------------|  
-| ![Screenshot](https://github.com/user-attachments/assets/example12.png) |  
+| ![Screenshot 2025-04-22 185747](https://github.com/user-attachments/assets/3d1ef6c0-5920-426e-ad01-2a167dfa2ee8) | 
+
 ---  
 
 ### 🎨 **Overall Screenshots in IDE**  
