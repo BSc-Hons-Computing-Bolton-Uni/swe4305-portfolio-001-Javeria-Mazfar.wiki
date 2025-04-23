@@ -64,7 +64,15 @@ Tykhomyrov (2006) emphasizes that polymorphism allows for dynamic method invocat
 
 ---
 
+SOLID Principles
 
+The SOLID principles, introduced by Robert C. Martin, serve as foundational guidelines for creating robust and maintainable object-oriented software. The Single Responsibility Principle (SRP) dictates that a class should have only one reason to change, promoting cohesion. The Open-Closed Principle (OCP) suggests that software entities should be open for extension but closed for modification, enhancing flexibility. The Liskov Substitution Principle (LSP) requires that derived classes be substitutable for their base classes, ensuring consistency . The Interface Segregation Principle (ISP) advocates for creating specific interfaces rather than general-purpose ones, reducing unnecessary dependencies. Lastly, the Dependency Inversion Principle (DIP) emphasizes that high-level modules should not depend on low-level modules; both should depend on abstractions .
+
+---
+
+Design Patterns
+
+Design patterns provide standardized solutions to common software design problems, facilitating code reuse and system scalability. The "Gang of Four" (GoF) cataloged 23 classic design patterns, categorized into creational, structural, and behavioral patterns . Creational patterns, like the Singleton and Factory, deal with object creation mechanisms. Structural patterns, such as Adapter and Composite, focus on class and object composition. Behavioral patterns, including Observer and Strategy, concentrate on object interaction and responsibility distribution . Implementing these patterns can lead to more maintainable and adaptable codebases.​
 
 
 
@@ -87,3 +95,10 @@ Saharawat, V. (2023). OOP Principles: 4 Principles of Object Oriented Programmin
 
 Tykhomyrov, O. (2006). Object Oriented Programming Principles. ICTP. Available at: https://indico.ictp.it/event/a05231/session/11/contribution/8/material/0/0.pdf
 
+BMC Software. (2024). SOLID Principles in Object Oriented Design. Available at: https://www.bmc.com/blogs/solid-design-principles/
+
+DigitalOcean. (2024). SOLID: The First 5 Principles of Object Oriented Design. Available at: https://www.digitalocean.com/community/conceptual-articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design
+
+Coursera. (2025). Gang of Four Design Patterns - A Guide to Object-Oriented Design. Available at: https://www.coursera.org/articles/gang-of-four-design-patterns
+
+GeeksforGeeks. (2025). Software Design Patterns Tutorial. Available at: https://www.geeksforgeeks.org/software-design-patterns/
