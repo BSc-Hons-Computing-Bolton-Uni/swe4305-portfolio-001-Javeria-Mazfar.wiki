@@ -20,25 +20,23 @@ For example, in a banking system, objects such as a bank account, a bank custome
 However, **Weisfeld (2008)** highlights that while OOP has been around since the 1960s, its adoption was initially slowed by the prevalence of non-OOP legacy systems. These systems, though functional, often lacked the flexibility and modularity offered by OOP.
 
 ---
-Structure of Object Oriented Programming:
 
-Object-oriented programming contains various structures, known as the building blocks of OOP. As stated by Ghorpade and Wadkar (2023), OOP enhances modularity, reusability and maintainability in software systems.
+## 🏗️ Structure of Object-Oriented Programming
 
-1. Objects
+Object-oriented programming contains various structures, known as the building blocks of OOP. As stated by Ghorpade and Wadkar (2023), OOP enhances **modularity**, **reusability**, and **maintainability** in software systems.
 
-An object is an instance of a class that encapsulates both state (attributes) and behavior (methods). Objects model real-world entities or abstract concepts. For example, a Car object may have attributes like color and model, and methods such as start and accelerate (Ghorpade and Wadkar, 2023). Objects are pivotal in OOP as they promote modularity and simplify debugging and maintenance.
 
-2. Classes
+### 1️⃣ Objects  
+An **object** is an instance of a class that encapsulates both **state** (attributes) and **behavior** (methods). Objects model real-world entities or abstract concepts. For example, a **Car object** may have attributes like **color** and **model**, and methods such as **start** and **accelerate** (Ghorpade and Wadkar, 2023). **Objects** are pivotal in OOP as they promote **modularity** and simplify **debugging** and **maintenance**.
 
-A class serves as a blueprint for creating objects, defining their structure and behavior. According to Brusca (2022), classes allow for the creation of multiple objects with shared attributes and functionalities. For instance, a Car class might define attributes like color and engineType and methods such as drive and brake. Each object instantiated from this class inherits these characteristics.
+### 2️⃣ Classes  
+A **class** serves as a blueprint for creating objects, defining their **structure** and **behavior**. According to Brusca (2022), **classes** allow for the creation of multiple objects with shared **attributes** and **functionalities**. For instance, a **Car class** might define attributes like **color** and **engineType** and methods such as **drive** and **brake**. Each **object** instantiated from this class inherits these characteristics.
 
-3. Methods
+### 3️⃣ Methods  
+**Methods** are functions defined within a class that describe the **behaviors** of an object. As highlighted by Raut (2020), **methods** operate on the **data** encapsulated within an object and are essential for implementing **object interactions**. For example, a **Car class** might include a method **start** to initiate the car's **engine**.
 
-Methods are functions defined within a class that describe the behaviors of an object. As highlighted by Raut (2020), methods operate on the data encapsulated within an object and are essential for implementing object interactions. For example, a Car class might include a method start() to initiate the car's engine.
-
-4. Instances
-
-An instance is a specific realization of a class. When a class is instantiated, memory is allocated for the object and its attributes are initialized. Brusca (2022) explains that instances are structurally identical to their class but hold unique data values. For example, two instances of the Car class may represent different cars with distinct colors and models.
+### 4️⃣ Instances  
+An **instance** is a specific realization of a class. When a class is instantiated, memory is allocated for the **object** and its attributes are initialized. Brusca (2022) explains that **instances** are structurally identical to their **class** but hold unique **data values**. For example, two **instances** of the **Car class** may represent different cars with distinct **colors** and **models**.
 
 ---
 Core Principles of Object-Oriented Programming (OOP)
