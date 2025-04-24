@@ -17,6 +17,12 @@ Object-oriented programming (OOP) is a paradigm that has significantly shaped mo
 
 For example, in a banking system, objects such as a bank account, a bank customer and a bank manager can represent distinct components of the system.
 
+
+<img src="https://github.com/user-attachments/assets/d33c46d6-1ada-4ecb-9137-c0bfdab3da51" alt="Download" width="300">
+
+<img src="https://github.com/user-attachments/assets/e6e3afc7-5a53-40bd-8434-1f15da563f2f" alt="Unnamed" width="400">
+
+
 However, **Weisfeld (2008)** highlights that while OOP has been around since the 1960s, its adoption was initially slowed by the prevalence of non-OOP legacy systems. These systems, though functional, often lacked the flexibility and modularity offered by OOP.
 
 ---
