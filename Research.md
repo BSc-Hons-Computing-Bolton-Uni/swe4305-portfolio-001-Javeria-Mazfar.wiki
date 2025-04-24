@@ -101,9 +101,9 @@ Together, these principles help structure software that is not only functional b
 
 **Design patterns** provide standardized solutions to common software design problems, facilitating **code reuse** and **system scalability**. The "Gang of Four" (**GoF**) cataloged **23 classic design patterns**, which are categorized into **creational**, **structural**, and **behavioral** patterns. **Creational patterns**, such as the **Singleton** and **Factory**, focus on **object creation mechanisms**. **Structural patterns**, like **Adapter** and **Composite**, emphasize **class and object composition**. **Behavioral patterns**, including **Observer** and **Strategy**, address **object interaction** and **responsibility distribution**. By implementing these patterns, developers can create codebases that are more **maintainable**, **adaptable**, and resilient to change.
 
-<img src="https://github.com/user-attachments/assets/608d8d3d-5e9f-48ee-b351-41fdcdce1a93" alt="Design Types" width="300">
+<img src="https://github.com/user-attachments/assets/608d8d3d-5e9f-48ee-b351-41fdcdce1a93" alt="Design Types" width="400">
 
-<img src="https://github.com/user-attachments/assets/0d045852-a57b-4497-a9dd-eebe1f4b4319" alt="Type of Design Pattern" width="400">
+<img src="https://github.com/user-attachments/assets/0d045852-a57b-4497-a9dd-eebe1f4b4319" alt="Type of Design Pattern" width="500">
 
 ---
 
