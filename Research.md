@@ -31,18 +31,36 @@ However, **Weisfeld (2008)** highlights that while OOP has been around since the
 
 Object-oriented programming contains various structures, known as the building blocks of OOP. As stated by Ghorpade and Wadkar (2023), OOP enhances **modularity**, **reusability**, and **maintainability** in software systems.
 
+<img src="https://github.com/user-attachments/assets/f3e6e2de-03b0-481b-aa27-29eac0e24910" alt="2022_09_image-102" width="400">
+
+<img src="https://github.com/user-attachments/assets/981bf421-6c3a-4372-abad-74b14ab65957" alt="5a2d561e9823dacfecdda467290b4724" width="400">
+
+
 
 ### 1️⃣ Objects  
 An **object** is an instance of a class that encapsulates both **state** (attributes) and **behavior** (methods). Objects model real-world entities or abstract concepts. For example, a **Car object** may have attributes like **color** and **model**, and methods such as **start** and **accelerate** (Ghorpade and Wadkar, 2023). **Objects** are pivotal in OOP as they promote **modularity** and simplify **debugging** and **maintenance**.
 
+<img src="https://github.com/user-attachments/assets/81d52a4d-fd7a-4733-99fc-4b8705f3855f" alt="1_wiNoE0YWZ94OrdlU850TWg" width="400">
+<img src="https://github.com/user-attachments/assets/cfb22d94-f1fe-4bc4-ab8f-5e6e3c1bc012" alt="object-instance-of-class" width="400">
+
+
 ### 2️⃣ Classes  
 A **class** serves as a blueprint for creating objects, defining their **structure** and **behavior**. According to Brusca (2022), **classes** allow for the creation of multiple objects with shared **attributes** and **functionalities**. For instance, a **Car class** might define attributes like **color** and **engineType** and methods such as **drive** and **brake**. Each **object** instantiated from this class inherits these characteristics.
+
+<img src="https://github.com/user-attachments/assets/6db65849-37c5-4b7a-aea4-05a34e66bd37" alt="inheritance" width="400">
+<img src="https://github.com/user-attachments/assets/0c6ea1e3-ec2c-41ac-b435-5757833b5b8d" alt="class_oops_in_php" width="400">
 
 ### 3️⃣ Methods  
 **Methods** are functions defined within a class that describe the **behaviors** of an object. As highlighted by Raut (2020), **methods** operate on the **data** encapsulated within an object and are essential for implementing **object interactions**. For example, a **Car class** might include a method **start** to initiate the car's **engine**.
 
+<img src="https://github.com/user-attachments/assets/ca205e02-86a3-46f5-834e-7e7a4ce7aa14" alt="Methods Example" width="300">
+<img src="https://github.com/user-attachments/assets/e79eae8a-7fd3-44a9-9274-c5ad1e8afed6" alt="Design Example" width="300">
+
+
 ### 4️⃣ Instances  
 An **instance** is a specific realization of a class. When a class is instantiated, memory is allocated for the **object** and its attributes are initialized. Brusca (2022) explains that **instances** are structurally identical to their **class** but hold unique **data values**. For example, two **instances** of the **Car class** may represent different cars with distinct **colors** and **models**.
+
+
 
 ---
 
