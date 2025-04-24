@@ -74,6 +74,10 @@ Similarly, **Petkov (2018)** explains that encapsulation ensures an object's **i
 
 The **SOLID principles**, introduced by software engineer **Robert C. Martin** (often referred to as "Uncle Bob"), serve as foundational guidelines for designing robust, maintainable, and scalable object-oriented software systems. These five principles help developers write code that is easier to manage, test, and expand over time.
 
+<img src="https://github.com/user-attachments/assets/50a14cdf-b3a2-4eeb-99b8-90c7bfcde7bb" alt="SOLID Principles" width="500">
+<img src="https://github.com/user-attachments/assets/2a1606cd-e08a-46a4-8f5a-1d8eab90f259" alt="Image Description" width="500">
+
+
 ### 1️⃣ Single Responsibility Principle (SRP)  
 A class should have only one reason to change, meaning it should have only one job or responsibility. This principle promotes **cohesion** and makes the system easier to maintain and debug.
 
@@ -96,6 +100,10 @@ Together, these principles help structure software that is not only functional b
 ### 🧩 Design Patterns
 
 **Design patterns** provide standardized solutions to common software design problems, facilitating **code reuse** and **system scalability**. The "Gang of Four" (**GoF**) cataloged **23 classic design patterns**, which are categorized into **creational**, **structural**, and **behavioral** patterns. **Creational patterns**, such as the **Singleton** and **Factory**, focus on **object creation mechanisms**. **Structural patterns**, like **Adapter** and **Composite**, emphasize **class and object composition**. **Behavioral patterns**, including **Observer** and **Strategy**, address **object interaction** and **responsibility distribution**. By implementing these patterns, developers can create codebases that are more **maintainable**, **adaptable**, and resilient to change.
+
+<img src="https://github.com/user-attachments/assets/608d8d3d-5e9f-48ee-b351-41fdcdce1a93" alt="Design Types" width="500">
+
+<img src="https://github.com/user-attachments/assets/0d045852-a57b-4497-a9dd-eebe1f4b4319" alt="Type of Design Pattern" width="600">
 
 ---
 
