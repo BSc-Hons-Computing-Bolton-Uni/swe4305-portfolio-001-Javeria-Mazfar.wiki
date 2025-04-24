@@ -60,7 +60,8 @@ A **class** serves as a blueprint for creating objects, defining their **structu
 ### 4️⃣ Instances  
 An **instance** is a specific realization of a class. When a class is instantiated, memory is allocated for the **object** and its attributes are initialized. Brusca (2022) explains that **instances** are structurally identical to their **class** but hold unique **data values**. For example, two **instances** of the **Car class** may represent different cars with distinct **colors** and **models**.
 
-
+<img src="https://github.com/user-attachments/assets/14629bf3-c453-4eb2-a4ce-52daa8ddb971" alt="Classes and Instances" width="400">
+<img src="https://github.com/user-attachments/assets/fe30b3a2-1604-4e39-ba68-5e1d3dee00cd" alt="OOP Instance Examples" width="400">
 
 ---
 
@@ -72,11 +73,20 @@ Object-Oriented Programming (OOP) is founded on four core principles:
 
 **Encapsulation** involves bundling **data** and the **methods** that operate on that data within a single unit, typically a **class**. This principle restricts direct access to some of an object's components, which is a means of preventing unintended interference and misuse. As stated by **Saharawat (2023)**, encapsulation uses **access specifiers** like **public**, **private**, and **protected** to control access to the internal state of objects. For instance, in a **BankAccount class**, the **balance** can be kept **private**, and access to it can be controlled through **public methods** like **Deposit** and **Withdraw**. This ensures that the internal representation of the object is hidden from the outside, exposing only what is necessary for the object's use.
 
+<img src="https://github.com/user-attachments/assets/6fd9f3ce-6337-4cbc-acd3-447b0686088a" alt="Image 1" width="400">
+<img src="https://github.com/user-attachments/assets/0aef32e9-8a1c-47c9-a91f-171cdca355ea" alt="Image 2" width="400">
+
+
 Similarly, **Petkov (2018)** explains that encapsulation ensures an object's **internal state** is shielded from external modification, promoting a controlled interaction through **public methods**. This design promotes a clear separation between an object's **internal state** and its **external behavior**, enhancing **modularity** and reducing **complexity**.
 
 ### 2️⃣ Abstraction  
 
 **Abstraction** focuses on exposing only the **essential features** of an object while hiding the complex **implementation details**. This principle simplifies interaction with complex systems by providing a clear **interface**. As per **Saharawat (2023)**, abstraction allows users to interact with objects without needing to understand the intricate workings behind them. For example, when using a **car**, a driver interacts with controls like the **steering wheel** and **pedals** without needing to comprehend the **engine's mechanics**.
+
+<img src="https://github.com/user-attachments/assets/beea6ab6-591c-46e7-90d5-247bf86a243c" alt="Characteristics of Object-Oriented Programming" width="400">
+
+<img src="https://github.com/user-attachments/assets/04b1ccdc-ac90-4bea-b675-6e1bcb07be4e" alt="Abstraction" width="400">
+
 
 **Petkov (2018)** further illustrates abstraction by comparing it to using a **coffee machine**: users press buttons to make coffee without knowing the **internal processes**. This approach promotes **simplicity** and reduces the impact of changes in the **internal implementation** on the overall system.
 
@@ -84,11 +94,20 @@ Similarly, **Petkov (2018)** explains that encapsulation ensures an object's **i
 
 **Inheritance** allows a new class, known as a **subclass**, to acquire the **properties** and **behaviors** of an existing class, referred to as a **superclass**. This mechanism promotes **code reusability** and establishes a hierarchical relationship between classes. According to **Saharawat (2023)**, inheritance enables the creation of **specialized classes** that build upon the foundation of existing ones, facilitating the **extension** and **maintenance** of code.
 
+<img src="https://github.com/user-attachments/assets/d6868cfc-2102-4354-a598-7a9fd51c2913" alt="Image 1" width="400">
+<img src="https://github.com/user-attachments/assets/3e1e62e9-e9b7-4291-a82b-c9fac9c8686e" alt="Image 2" width="400">
+
+
 **Tykhomyrov (2006)** discusses the "**is-a**" relationship inherent in inheritance, where a **subclass** represents a more specific type of its **superclass**. For instance, a **Dog class** can inherit from an **Animal class**, signifying that a **dog "is an" animal**. This relationship allows subclasses to **override** or **extend** the functionalities of their **superclasses**, providing **flexibility** and **adaptability** in code design.
 
 ### 4️⃣ Polymorphism  
 
 **Polymorphism** enables objects to be treated as instances of their **parent class** rather than their **actual class**. This principle allows for methods to behave differently based on the **object** that is invoking them. **Saharawat (2023)** notes that polymorphism can be achieved through **method overloading**, where multiple methods have the **same name** but **different parameters**, and **method overriding**, where a **subclass** provides a specific implementation of a method already defined in its **superclass**.
+
+
+<img src="https://github.com/user-attachments/assets/f75e1fa6-4d3d-482a-a899-6951df73a220" alt="Download Image 1" width="400">
+<img src="https://github.com/user-attachments/assets/5f6d52eb-82ae-4988-a052-586265b1e26a" alt="Download Image 2" width="400">
+
 
 **Tykhomyrov (2006)** emphasizes that polymorphism allows for **dynamic method invocation**, where the call to an overridden method is resolved at **runtime**, enabling **flexible** and **extensible** code. This capability is fundamental in designing systems that can handle new, unforeseen situations gracefully.
 
