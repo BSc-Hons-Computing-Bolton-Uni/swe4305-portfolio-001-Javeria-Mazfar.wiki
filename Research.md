@@ -74,8 +74,8 @@ Similarly, **Petkov (2018)** explains that encapsulation ensures an object's **i
 
 The **SOLID principles**, introduced by software engineer **Robert C. Martin** (often referred to as "Uncle Bob"), serve as foundational guidelines for designing robust, maintainable, and scalable object-oriented software systems. These five principles help developers write code that is easier to manage, test, and expand over time.
 
-<img src="https://github.com/user-attachments/assets/50a14cdf-b3a2-4eeb-99b8-90c7bfcde7bb" alt="SOLID Principles" width="300">
-<img src="https://github.com/user-attachments/assets/2a1606cd-e08a-46a4-8f5a-1d8eab90f259" alt="Image Description" width="300">
+<img src="https://github.com/user-attachments/assets/50a14cdf-b3a2-4eeb-99b8-90c7bfcde7bb" alt="SOLID Principles" width="400">
+<img src="https://github.com/user-attachments/assets/2a1606cd-e08a-46a4-8f5a-1d8eab90f259" alt="Image Description" width="400">
 
 
 ### 1️⃣ Single Responsibility Principle (SRP)  
