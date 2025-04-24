@@ -29,7 +29,7 @@ However, **Weisfeld (2008)** highlights that while OOP has been around since the
 
 ## 🏗️ Structure of Object-Oriented Programming
 
-Object-oriented programming contains various structures, known as the building blocks of OOP. As stated by Ghorpade and Wadkar (2023), OOP enhances **modularity**, **reusability**, and **maintainability** in software systems.
+Object-oriented programming contains various structures, known as the building blocks of OOP. As stated by Ghorpade and Wadkar (2023), OOP enhances **modularity**, **reusability** and **maintainability** in software systems.
 
 <img src="https://github.com/user-attachments/assets/f3e6e2de-03b0-481b-aa27-29eac0e24910" alt="2022_09_image-102" width="400">
 
@@ -71,7 +71,7 @@ Object-Oriented Programming (OOP) is founded on four core principles:
  
 ### 1️⃣ Encapsulation  
 
-**Encapsulation** involves bundling **data** and the **methods** that operate on that data within a single unit, typically a **class**. This principle restricts direct access to some of an object's components, which is a means of preventing unintended interference and misuse. As stated by **Saharawat (2023)**, encapsulation uses **access specifiers** like **public**, **private**, and **protected** to control access to the internal state of objects. For instance, in a **BankAccount class**, the **balance** can be kept **private**, and access to it can be controlled through **public methods** like **Deposit** and **Withdraw**. This ensures that the internal representation of the object is hidden from the outside, exposing only what is necessary for the object's use.
+**Encapsulation** involves bundling **data** and the **methods** that operate on that data within a single unit, typically a **class**. This principle restricts direct access to some of an object's components, which is a means of preventing unintended interference and misuse. As stated by **Saharawat (2023)**, encapsulation uses **access specifiers** like **public**, **private** and **protected** to control access to the internal state of objects. For instance, in a **BankAccount class**, the **balance** can be kept **private** and access to it can be controlled through **public methods** like **Deposit** and **Withdraw**. This ensures that the internal representation of the object is hidden from the outside, exposing only what is necessary for the object's use.
 
 <img src="https://github.com/user-attachments/assets/6fd9f3ce-6337-4cbc-acd3-447b0686088a" alt="Image 1" width="400">
 <img src="https://github.com/user-attachments/assets/0aef32e9-8a1c-47c9-a91f-171cdca355ea" alt="Image 2" width="400">
@@ -102,7 +102,7 @@ Similarly, **Petkov (2018)** explains that encapsulation ensures an object's **i
 
 ### 4️⃣ Polymorphism  
 
-**Polymorphism** enables objects to be treated as instances of their **parent class** rather than their **actual class**. This principle allows for methods to behave differently based on the **object** that is invoking them. **Saharawat (2023)** notes that polymorphism can be achieved through **method overloading**, where multiple methods have the **same name** but **different parameters**, and **method overriding**, where a **subclass** provides a specific implementation of a method already defined in its **superclass**.
+**Polymorphism** enables objects to be treated as instances of their **parent class** rather than their **actual class**. This principle allows for methods to behave differently based on the **object** that is invoking them. **Saharawat (2023)** notes that polymorphism can be achieved through **method overloading**, where multiple methods have the **same name** but **different parameters** and **method overriding**, where a **subclass** provides a specific implementation of a method already defined in its **superclass**.
 
 
 <img src="https://github.com/user-attachments/assets/f75e1fa6-4d3d-482a-a899-6951df73a220" alt="Download Image 1" width="400">
@@ -115,7 +115,7 @@ Similarly, **Petkov (2018)** explains that encapsulation ensures an object's **i
 
 ### 🧱 SOLID Principles
 
-The **SOLID principles**, introduced by software engineer **Robert C. Martin** (often referred to as "Uncle Bob"), serve as foundational guidelines for designing robust, maintainable, and scalable object-oriented software systems. These five principles help developers write code that is easier to manage, test, and expand over time.
+The **SOLID principles**, introduced by software engineer **Robert C. Martin** (often referred to as "Uncle Bob"), serve as foundational guidelines for designing robust, maintainable and scalable object-oriented software systems. These five principles help developers write code that is easier to manage, test and expand over time.
 
 <img src="https://github.com/user-attachments/assets/50a14cdf-b3a2-4eeb-99b8-90c7bfcde7bb" alt="SOLID Principles" width="400">
 <img src="https://github.com/user-attachments/assets/2a1606cd-e08a-46a4-8f5a-1d8eab90f259" alt="Image Description" width="400">
@@ -142,7 +142,7 @@ Together, these principles help structure software that is not only functional b
 
 ### 🧩 Design Patterns
 
-**Design patterns** provide standardized solutions to common software design problems, facilitating **code reuse** and **system scalability**. The "Gang of Four" (**GoF**) cataloged **23 classic design patterns**, which are categorized into **creational**, **structural**, and **behavioral** patterns. **Creational patterns**, such as the **Singleton** and **Factory**, focus on **object creation mechanisms**. **Structural patterns**, like **Adapter** and **Composite**, emphasize **class and object composition**. **Behavioral patterns**, including **Observer** and **Strategy**, address **object interaction** and **responsibility distribution**. By implementing these patterns, developers can create codebases that are more **maintainable**, **adaptable**, and resilient to change.
+**Design patterns** provide standardized solutions to common software design problems, facilitating **code reuse** and **system scalability**. The "Gang of Four" (**GoF**) cataloged **23 classic design patterns**, which are categorized into **creational**, **structural** and **behavioral** patterns. **Creational patterns**, such as the **Singleton** and **Factory**, focus on **object creation mechanisms**. **Structural patterns**, like **Adapter** and **Composite**, emphasize **class and object composition**. **Behavioral patterns**, including **Observer** and **Strategy**, address **object interaction** and **responsibility distribution**. By implementing these patterns, developers can create codebases that are more **maintainable**, **adaptable** and resilient to change.
 
 <img src="https://github.com/user-attachments/assets/608d8d3d-5e9f-48ee-b351-41fdcdce1a93" alt="Design Types" width="300">
 
@@ -150,13 +150,13 @@ Together, these principles help structure software that is not only functional b
 
 ---
 
-## 🚀 Practical Applications in Software Development
+##  🖥️ Practical Applications in Software Development
 
 ### 1️⃣ Microsoft Office Suite  
 📄 As stated by Noob to Master (n.d.), Microsoft Office applications such as **Word** and **Excel** implement OOP principles by treating documents and functionalities as objects. This modular approach allows developers to extend functionality using macros, promoting maintainability and reuse.
 
 ### 2️⃣ Android Operating System  
-📱 Android development, primarily in **Java** and **Kotlin**, applies OOP by structuring activities, services, and components as objects. This facilitates modularity and allows code reuse across millions of devices (Noob to Master, n.d.).
+📱 Android development, primarily in **Java** and **Kotlin**, applies OOP by structuring activities, services and components as objects. This facilitates modularity and allows code reuse across millions of devices (Noob to Master, n.d.).
 
 ### 3️⃣ Unity 3D Game Engine  
 🎮 Unity uses OOP to model game entities (e.g., characters, obstacles) as objects with their own methods and attributes. As discussed by Noob to Master (n.d.), this supports **polymorphism** and **encapsulation**, allowing game logic to be more reusable and scalable.
@@ -168,13 +168,13 @@ Together, these principles help structure software that is not only functional b
 🏭 EnableGeek (n.d.) illustrates that **ERP systems**, widely used in manufacturing, implement OOP to represent business entities like orders and products as objects. This object-based architecture improves extensibility and integration between different modules.
 
 ### 6️⃣ Online Banking Platforms  
-🏦 According to Vollcom Digital (n.d.), banking software models accounts, transactions, and users using OOP classes. This enhances security and consistency while supporting scalable transaction handling.
+🏦 According to Vollcom Digital (n.d.), banking software models accounts, transactions and users using OOP classes. This enhances security and consistency while supporting scalable transaction handling.
 
 ### 7️⃣ E-commerce Platforms  
-🛒 E-commerce systems like **Shopify** and **Magento** rely on OOP to define reusable object classes for products, users, carts, and payments. As noted by Noob to Master (n.d.), this design supports easy feature updates, customization, and plugin development.
+🛒 E-commerce systems like **Shopify** and **Magento** rely on OOP to define reusable object classes for products, users, carts and payments. As noted by Noob to Master (n.d.), this design supports easy feature updates, customization and plugin development.
 
 ### 8️⃣ CRM Software (e.g., Salesforce)  
-📊 Salesforce’s **CRM structure** is built on OOP concepts where leads, contacts, and opportunities are object instances. This structure, as explained by Noob to Master (n.d.), allows businesses to customize and scale their systems efficiently.
+📊 Salesforce’s **CRM structure** is built on OOP concepts where leads, contacts and opportunities are object instances. This structure, as explained by Noob to Master (n.d.), allows businesses to customize and scale their systems efficiently.
 
 ---
 
@@ -196,9 +196,12 @@ OOP’s focus on **mutable state** and **object identity** may conflict with fun
 
 ## 🏁 Conclusion 
 
-Object-oriented programming (OOP) plays a vital role in developing scalable and maintainable software. Its principles—**encapsulation**, **abstraction**, **inheritance**, and **polymorphism** promote modularity and reusability. With **SOLID principles** and **design patterns**, OOP becomes more structured and adaptable to change.
+Object-oriented programming (OOP) plays a vital role in developing scalable and maintainable software. Its principles—**encapsulation**, **abstraction**, **inheritance** and **polymorphism** promote modularity and reusability. With **SOLID principles** and **design patterns**, OOP becomes more structured and adaptable to change.
 
 As shown in real-world applications like **Android**, **Unity**, and **Salesforce**, OOP enhances flexibility and efficiency. However, challenges such as **steep learning curves** and **performance trade-offs** must be considered. Understanding OOP remains essential as technologies evolve to ensure software systems are robust.
+
+<img src="https://github.com/user-attachments/assets/d35d85d0-4e37-4689-b2b1-5b435113fd11" alt="Image Example" width="600">
+
 
 ---
 
