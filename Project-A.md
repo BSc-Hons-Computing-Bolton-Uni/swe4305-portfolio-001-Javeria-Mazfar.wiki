@@ -275,6 +275,8 @@ The evaluation section explores **potential limitations** of the playlist applic
 <details>  
 <summary><b>📌 Discussion 🔽</b></summary>  
 
+<br>  
+
  🔸 Right now, when a user plays a song, it only increases the play count like it doesn't actually play any music. A good improvement would be to add real music playback by linking short audio files to each song because this would make the app feel much closer to a real music player instead of just clicking a button that changes a number.
 
  🔸 If there’s a long list of songs, it becomes hard to manually scroll and find the one you want. A simple search feature like song title or artist name would make it much easier for users to quickly find what they’re looking for and saves a lot of time.
