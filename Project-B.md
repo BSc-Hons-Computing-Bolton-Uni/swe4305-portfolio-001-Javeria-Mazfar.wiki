@@ -350,4 +350,18 @@ The evaluation section explores **potential limitations** of the Student Perform
 <details>  
 <summary><b>📌 Discussion 🔽</b></summary>  
 
-</details>  
+<br>  
+
+ 🔸 Students and modules are currently added or edited one-by-one which can get tedious if there’s a lot of data. Allowing batch operations like importing or exporting data from a CSV file or adding multiple students/modules at once would save a lot of time and make the system more efficient for users and avoid wasting hours on manual entry.
+
+ 🔸 The current error handling covers basic input validation but deeper issues like deleting a module that already has student marks attached aren’t properly handled. Improved error handling would catch and prevent these kinds of problems and make the system much more stable and prevent crashes which is important because users need to trust that their information is safe and won’t accidentally get messed up.
+
+ 🔸 The console interface works fine but it’s just basic text like no colors, no buttons, no easy navigation. A GUI version would make the app way more user-friendly especially for people who aren’t comfortable using command-line interfaces and it would also make the system feel professional for a wider range of users.
+
+ 🔸 Right now, the system can show a student's grade for individual modules but there’s no proper report that lists all modules, marks and grades together for one student. A detailed grade report would be much more useful as it would make the system more practical for real academic use.
+
+ 🔸 The application treats all students as if they are from the same year of study, without any separation for different levels. Adding fields for year and semester would help organize modules properly and make it easier to manage student data across different academic years like a real university system.
+
+ 🔸 Right now, the analytics only include mean, minimum and maximum marks per module. More advanced performance analytics like pass rates and grade distribution percentages would make the system more powerful and give better insights into how students are performing overall, which is really helpful for the users when tracking academic progress over time.
+
+</details>
