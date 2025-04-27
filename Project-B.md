@@ -51,7 +51,7 @@ Below is a **detailed breakdown** of each use case, describing **what happens in
 | **📝 Input Student Marks** | Admin             | Allows the admin to input marks for students in a specific module. | The student and module exist in the system. | 📊 The student's marks are recorded in the system.                                |
 | **✏️ Update Student Marks**| Admin             | Enables the admin to update the marks of students.              | The student and module exist in the system. | 🔄 The student's marks are updated in the system.                                 |
 | **📊 Display Student Grades**| Admin            | Displays the grades of students based on their marks.           | The student marks are recorded in the system. | 🎓 The grades of students are displayed.                                          |
-| **📈 Calculate Module Statistics** | Admin       | Calculates mean, minimum, and maximum marks for a specific module. | The marks for the module are recorded in the system. | 📊 The calculated statistics (mean, min, and max marks) are displayed.            |
+| **📈 Calculate Module Statistics** | Admin       | Calculates mean, minimum and maximum marks for a specific module. | The marks for the module are recorded in the system. | 📊 The calculated statistics (mean, min and max marks) are displayed.            |
 | **📊 Display Grade Profile** | Student         | Displays the grade profile (percentage of students achieving each grade). | The grades of all students in the module are recorded. | 📉 The grade profile is displayed with percentage breakdown by grade category (e.g., A, B, etc.). |
 
 
