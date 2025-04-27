@@ -275,6 +275,16 @@ The evaluation section explores **potential limitations** of the playlist applic
 <details>  
 <summary><b>📌 Discussion 🔽</b></summary>  
 
-</details>  
+ 🔸 Right now, when a user plays a song, it only increases the play count like it doesn't actually play any music. A good improvement would be to add real music playback by linking short audio files to each song because this would make the app feel much closer to a real music player instead of just clicking a button that changes a number.
 
+ 🔸 If there’s a long list of songs, it becomes hard to manually scroll and find the one you want. A simple search feature like song title or artist name would make it much easier for users to quickly find what they’re looking for and saves a lot of time.
 
+ 🔸 Currently, songs have to be added one by one which can get annoying fast. So, by allowing the user to add multiple songs at once, maybe by entering them separated by commas would make the app feel less tedious to use.
+
+ 🔸 Right now, a song only stores the artist, title and play count. There's no extra information like genre or year. So, by adding fields for genre and year would make the app feel more detailed and it would help users sort and filter their music better.
+
+ 🔸 If you make a mistake when adding a song there’s no way to fix it like you’d have to delete it and re-add it. Therefore, an option to edit song details would make the app much more user-friendly and save users from unnecessary extra steps.
+
+ 🔸 Another useful extension could be to allow users to mark their favourite songs and then have an option to only view "liked" songs. It’s a small change but it would make the app feel a lot more personal and modern like real music apps do.
+
+</details>
