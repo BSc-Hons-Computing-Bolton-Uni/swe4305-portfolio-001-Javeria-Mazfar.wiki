@@ -27,7 +27,7 @@ However, **Weisfeld (2008)** highlights that while OOP has been around since the
 
 ---
 
-## 🏗️ Structure of Object-Oriented Programming
+## <img src="https://github.com/user-attachments/assets/062bd67b-8b92-45cd-9610-572ab0db6fbe" alt="9677982" width="40" style="margin-right: 30px;"> Structure of Object-Oriented Programming
 
 Object-oriented programming contains various structures, known as the building blocks of OOP. As stated by Ghorpade and Wadkar (2023), OOP enhances **modularity**, **reusability** and **maintainability** in software systems.
 
