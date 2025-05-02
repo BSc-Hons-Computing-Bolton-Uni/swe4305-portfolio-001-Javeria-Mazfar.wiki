@@ -77,6 +77,7 @@ The development section provides an **implementation overview** of the playlist 
 
 <summary><b>📌  Video 🔽</b></summary>
 
+https://drive.google.com/file/d/1nshDUjgz7x9FpWyZKbu_-5HOSf7PGgXg/view?usp=drive_link
 
 </details>
 
