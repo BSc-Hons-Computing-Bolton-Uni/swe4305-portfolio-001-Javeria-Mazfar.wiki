@@ -80,6 +80,11 @@ The **UML-Class Diagram** provides a **structural view** of the student module s
 
 ## 🖥 Development  
 
+The development section provides an **implementation overview** of the Student Performance application, demonstrating its **functionality** through a video that showcase key features and system behavior.
+
+---
+
+
 <details>
 <summary><b>🔽 Watch the Video</b></summary>
 
