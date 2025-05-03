@@ -70,21 +70,18 @@ The **UML-Class Diagram** provides a **structural view** of the playlist system.
 
 ## 🖥 Development  
 
-The development section provides an **implementation overview** of the playlist application, demonstrating its **functionality** through videos and screenshots that showcase key features and system behavior.
+The development section provides an **implementation overview** of the playlist application, demonstrating its **functionality** through a video that showcase key features and system behavior.
 
 ---
+
 <details>
+<summary><b>🔽 Watch the Video</b></summary>
 
-<summary><b>📌  Video 🔽</b></summary>
+<br>
 
-https://drive.google.com/file/d/1nshDUjgz7x9FpWyZKbu_-5HOSf7PGgXg/view?usp=drive_link
+[![Watch the Video](https://github.com/user-attachments/assets/0003e029-b580-4b05-99ea-fd2ce06d9be7)](https://vimeo.com/1081132183)
 
-</details>
-
----
-<details>
-<summary><b>📌  Screenshot Gallery 🔽</b></summary>
-
+<br>
 
 </details>
 
@@ -291,3 +288,5 @@ The evaluation section explores **potential limitations** of the playlist applic
  🔸 Another useful extension could be to allow users to mark their favourite songs and then have an option to only view "liked" songs. It’s a small change but it would make the app feel a lot more personal and modern like real music apps do.
 
 </details>
+
+
