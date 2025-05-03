@@ -35,8 +35,8 @@ Each component will demonstrate my **understanding and application of Object-Ori
 
 | 📌 **Component** | 📊 **Weighting** |  
 |----------------|---------------|  
-| 🏆 **Weekly Exercises** | 25% |  
+| 🏆 **Logbook** | 20% |  
 | 🎵 **Project A: Playlist Application** | 25% |  
 | 🎓 **Project B: Student Performance System** | 35% |  
-| 📖 **Research Task** | 10% |  
+| 📖 **Research Task** | 15% |  
 | ✍️ **Reflective Review** | 5% |
