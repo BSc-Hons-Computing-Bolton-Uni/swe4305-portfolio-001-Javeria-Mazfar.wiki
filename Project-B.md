@@ -81,16 +81,13 @@ The **UML-Class Diagram** provides a **structural view** of the student module s
 ## 🖥 Development  
 
 <details>
+<summary><b>🔽 Watch the Video</b></summary>
 
-<summary><b>📌  Video 🔽</b></summary>
+<br>
 
+[![Watch the Video](https://github.com/user-attachments/assets/5e40ee26-59c7-4651-9ff3-b9c1e4cf2584)](https://vimeo.com/1081159364)
 
-</details>
-
----
-<details>
-<summary><b>📌  Screenshot Gallery 🔽</b></summary>
-
+<br>
 
 </details>
 
