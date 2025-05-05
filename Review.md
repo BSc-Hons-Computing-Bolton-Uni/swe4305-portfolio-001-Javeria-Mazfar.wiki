@@ -4,6 +4,11 @@ This task requires a detailed reflective analysis of the portfolio assessment. T
 
 ---
 
+<details>
+<summary><b>📌 Reflection 🔽</b></summary>  
+
+&nbsp;
+
 The logbook exercises were usually straightforward but at the end there was an extension task that was difficult because I didn’t know how to separate marks into their own class instead of storing them inside student objects. I also struggled with linking marks correctly to both students and modules without breaking the data structure. After looking at examples, I noticed that I needed a dedicated ModuleMark class that better structured the system. After some failed attempts, I got it working.
 
 When I started testing Project A (Playlist Application), I realized I had forgotten to add validation for negative play counts and handling empty playlists in unit testing and blackbox testing. The system accepted negative values which made no sense and when the playlist was empty, it just returned nothing without a proper message. To fix this, I added checks to prevent negative inputs and ensured a clear message was displayed when no songs were available for a user-friendly system.
@@ -16,3 +21,5 @@ Documenting the video on GitHub Wiki was much harder than recording it. I couldn
 During research on OOP principles in practical software development, I found that there was very limited information available online. Most sources only covered basic definitions or theoretical explanations but there wasn’t much on how these principles are implemented in real-world projects. So, I couldn’t compare different perspectives.
 
 Completing this portfolio has significantly improved my programming skills and I am confident in applying OOP principles effectively. Going forward, I would check platform limitations earlier to avoid unnecessary trial and error, so that embedding external content is less complicated. Additionally, I’ll document my code properly from the start to avoid wasting time searching for bugs. 
+
+</details>
