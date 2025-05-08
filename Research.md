@@ -46,12 +46,12 @@ Object-oriented programming contains various structures, known as the building b
   <tr>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/f3e6e2de-03b0-481b-aa27-29eac0e24910" alt="OOP Concepts Java Diagram" width="400"><br>
-      <em><strong>Figure 3:</strong> Key Object-Oriented Programming Concepts in Java.<br>
+      <em><strong>Figure 3:</strong> Object-Oriented Programming Concepts in Java.<br>
       Source: <a href="https://www.shiksha.com/online-courses/articles/oops-concepts-in-java/">Shiksha</a></em>
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/981bf421-6c3a-4372-abad-74b14ab65957" alt="OOP Principles Visual Summary" width="400"><br>
-      <em><strong>Figure 4:</strong> Visual Summary of Object-Oriented Programming Principles.<br>
+      <em><strong>Figure 4:</strong> Summary of Object-Oriented Programming Principles.<br>
       Source: <a href="https://www.linkedin.com/posts/waqarullah%E2%9C%85_oop-coding-objectorientedprogramming-activity-7239671124207251456-cWr-">LinkedIn</a></em>
     </td>
   </tr>
@@ -67,12 +67,12 @@ An **object** is an instance of a class that encapsulates both **state** (attrib
   <tr>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/81d52a4d-fd7a-4733-99fc-4b8705f3855f" alt="Class and Object Concept in OOP" width="400"><br>
-      <em><strong>Figure 5:</strong> Illustration of Object in Object-Oriented Programming.<br>
+      <em><strong>Figure 5:</strong> Illustration of Object in OOP.<br>
       Source: <a href="https://www.enjoyalgorithms.com/blog/classe-and-object-in-oops/">EnjoyAlgorithms</a></em>
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/cfb22d94-f1fe-4bc4-ab8f-5e6e3c1bc012" alt="Object as Instance of Class" width="400"><br>
-      <em><strong>Figure 6:</strong> Object as an Instance of a Class in OOP.<br>
+      <em><strong>Figure 6:</strong> Object as an Instance of a Class.<br>
       Source: <a href="https://bparanj.gitbooks.io/ruby-basics/content/third_chapter.html">GitBook: Ruby Basics</a></em>
     </td>
   </tr>
@@ -86,7 +86,7 @@ A **class** serves as a blueprint for creating objects, defining their **structu
   <tr>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/6db65849-37c5-4b7a-aea4-05a34e66bd37" alt="Inheritance in Java OOP" width="400"><br>
-      <em><strong>Figure 7:</strong> Visualization of Inheritance Using Java Classes and Objects.<br>
+      <em><strong>Figure 7:</strong> Visualization of Inheritance Using Java Classes.<br>
       Source: <a href="https://levelup.gitconnected.com/java-classes-and-objects-a312db4bc785">LevelUp on GitConnected</a></em>
     </td>
     <td align="center">
@@ -105,12 +105,12 @@ A **class** serves as a blueprint for creating objects, defining their **structu
   <tr>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/ca205e02-86a3-46f5-834e-7e7a4ce7aa14" alt="Method Example in OOP" width="300"><br>
-      <em><strong>Figure 9:</strong> Example of a Method Defined Inside a Class in OOP.<br>
+      <em><strong>Figure 9:</strong> Method Defined Inside a Class in OOP.<br>
       Source: <a href="https://www.google.com/search?q=oop+method+class+example">Google Image Search</a></em>
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/e79eae8a-7fd3-44a9-9274-c5ad1e8afed6" alt="Object Property Method Diagram" width="300"><br>
-      <em><strong>Figure 10:</strong> Diagram Showing Relationship Between Object, Property, and Method.<br>
+      <em><strong>Figure 10:</strong> Relationship Between Object, Property and Method.<br>
       Source: <a href="https://medium.com/@jordanIrabor/oops-here-comes-the-oop-26b103be2d83">Medium</a></em>
     </td>
   </tr>
@@ -125,12 +125,12 @@ An **instance** is a specific realization of a class. When a class is instantiat
   <tr>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/14629bf3-c453-4eb2-a4ce-52daa8ddb971" alt="OOP Classes and Instances Diagram" width="400"><br>
-      <em><strong>Figure 11:</strong> Diagram Explaining the Relationship Between Classes and Instances in OOP.<br>
+      <em><strong>Figure 11:</strong> Relationship Between Classes and Instances in OOP.<br>
       Source: <a href="https://www.google.com/search?q=oop+classes+instances+diagram">Google Image Search</a></em>
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/fe30b3a2-1604-4e39-ba68-5e1d3dee00cd" alt="OOP Instances in C++ Example" width="400"><br>
-      <em><strong>Figure 12:</strong> Instance Creation in Object-Oriented Programming Using C++.<br>
+      <em><strong>Figure 12:</strong> Instance Creation in Object-Oriented Programming.<br>
       Source: <a href="https://www3.ntu.edu.sg/home/ehchua/programming/cpp/cp3_OOP.html">NTU: C++ OOP Tutorial</a></em>
     </td>
   </tr>
@@ -151,12 +151,12 @@ Object-Oriented Programming (OOP) is founded on four core principles:
   <tr>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/6fd9f3ce-6337-4cbc-acd3-447b0686088a" alt="Encapsulation Overview Diagram" width="400"><br>
-      <em><strong>Figure 13:</strong> Visual Introduction to Encapsulation in Object-Oriented Programming.<br>
+      <em><strong>Figure 13:</strong> Visual Introduction to Encapsulation.<br>
       Source: <a href="https://www.linkedin.com/posts/dilshan-dekumpitiya-2a57a0183_introduction-of-encapsulation-oop-object-activity-7095072469257973761-yY5Y">LinkedIn Post by Dilshan Dekumpitiya</a></em>
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/0aef32e9-8a1c-47c9-a91f-171cdca355ea" alt="JavaScript Encapsulation Example" width="400"><br>
-      <em><strong>Figure 14:</strong> Example of Encapsulation in JavaScript Using OOP Principles.<br>
+      <em><strong>Figure 14:</strong> Example of Encapsulation.<br>
       Source: <a href="https://viktor-kukurba.medium.com/object-oriented-programming-in-javascript-4-encapsulation-4f9165cd26f9">Medium: Viktor Kukurba</a></em>
     </td>
   </tr>
@@ -202,7 +202,7 @@ Similarly, **Petkov (2018)** explains that encapsulation ensures an object's **i
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/3e1e62e9-e9b7-4291-a82b-c9fac9c8686e" alt="Encapsulation and Access Control in OOP" width="400"><br>
-      <em><strong>Figure 18:</strong> Illustration of how inheritence works in OOP.<br>
+      <em><strong>Figure 18:</strong> Illustration of how inheritence works.<br>
       Source: <a href="https://www.google.com/search?sca_esv=bf58db3f14c3f703&lns_surface=26&biw=1536&bih=730&hl=en-GB&udm=48&si=APYL9buGmpQYpE6338c1FuRm_huDhoS-SW7UwUk0c_FqJnHYAdXy75cy21r0nXDWc0BvJ8zEDuhIoIEHSgrglm7pY3VPkc2wFCfanzhxxeH6Jz49GyW3_qCcRSkGyNuHupu2PpZOKVUHejhjy0jxl5iUpoKFE5sFv8E8AqHS41_xw23c7n98A-6pQqezAJtA8MgaXBz0oyof">Google Images Source</a></em>
     </td>
   </tr>
@@ -251,7 +251,7 @@ The **SOLID principles**, introduced by software engineer **Robert C. Martin** (
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/2a1606cd-e08a-46a4-8f5a-1d8eab90f259" alt="SOLID Acronym Illustrated" width="400"><br>
-      <em><strong>Figure 22:</strong> Illustrated explanation of SOLID acronym and its five principles.<br>
+      <em><strong>Figure 22:</strong> Illustrated explanation of SOLID acronym.<br>
       Source: <a href="https://www.google.com/search?sca_esv=bf58db3f14c3f703&lns_surface=26&biw=1536&bih=730&hl=en-GB&udm=48&si=APYL9btjK_SNHmRaLFZVMyGWr-LxT8rQIr8yewLrph5b0QvV687i4otOMPkih6w3Y8GPY-mcqpq-OYFtfO4V906-z4MDUIa9WoTu5o3Kke-534Og_UDerM4fmx0AqCujU0l27y-Xnxsi28JTpB3o_TW0jxnDrdVIqtMR8EQTGw63YuTsdo8hVLTY_dhyBCD_366TH4duB0Vc">Google Images Source</a></em>
     </td>
   </tr>
@@ -291,7 +291,7 @@ Together, these principles help structure software that is not only functional b
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/0d045852-a57b-4497-a9dd-eebe1f4b4319" alt="Types of Design Patterns" width="400"><br>
-      <em><strong>Figure 24:</strong> Classification of design patterns into Creational, Structural and Behavioral types.<br>
+      <em><strong>Figure 24:</strong> Classification of design patterns.<br>
       Source: <a href="https://www.google.com/search?sca_esv=bf58db3f14c3f703&lns_surface=26&biw=1536&bih=730&hl=en-GB&cs=0&udm=48&si=APYL9buGmpQYpE6338c1FuRm_huDhoS-SW7UwUk0c_FqJnHYAdXy75cy21r0nXDWc0BvJ8wsdn7XttmtjxZdHL_ZEWR_oQkcnrlhM4H_gn4-qTujiuClGYWEVSF8Vk9wsPct30NJw1HJ5rwtDnZGA3eljZayHwAt-i6UhQJQgflN4lwhuRX5Z6c1dZgIsxl70j0Z2PNgzb6k">Google Images Source</a></em>
     </td>
   </tr>
