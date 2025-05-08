@@ -21,7 +21,7 @@ For example, in a banking system, objects such as a bank account, a bank custome
   <tr>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/d33c46d6-1ada-4ecb-9137-c0bfdab3da51" alt="Download" width="300"><br>
-      <em><strong>Figure 1:</strong> Overview of Object-Oriented Programming.<br>
+      <em><strong>Figure 1:</strong> Object-Oriented Programming.<br>
       Source: <a href="https://medium.com/@satishlokhande5674/object-oriented-programming-f1a9660c04b8">Medium</a></em>
     </td>
     <td align="center">
@@ -67,7 +67,7 @@ An **object** is an instance of a class that encapsulates both **state** (attrib
   <tr>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/81d52a4d-fd7a-4733-99fc-4b8705f3855f" alt="Class and Object Concept in OOP" width="400"><br>
-      <em><strong>Figure 5:</strong> Illustration of Class and Object in Object-Oriented Programming.<br>
+      <em><strong>Figure 5:</strong> Illustration of Object in Object-Oriented Programming.<br>
       Source: <a href="https://www.enjoyalgorithms.com/blog/classe-and-object-in-oops/">EnjoyAlgorithms</a></em>
     </td>
     <td align="center">
@@ -91,7 +91,7 @@ A **class** serves as a blueprint for creating objects, defining their **structu
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/0c6ea1e3-ec2c-41ac-b435-5757833b5b8d" alt="Class Concept in OOP using PHP" width="400"><br>
-      <em><strong>Figure 8:</strong> Representation of a Class in OOP Using PHP.<br>
+      <em><strong>Figure 8:</strong> Representation of a Class in OOP.<br>
       Source: <a href="https://www.freeonlinetest.in/tutorials/class-in-oops/">FreeOnlineTest Tutorials</a></em>
     </td>
   </tr>
@@ -174,7 +174,7 @@ Similarly, **Petkov (2018)** explains that encapsulation ensures an object's **i
   <tr>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/beea6ab6-591c-46e7-90d5-247bf86a243c" alt="Characteristics of Object-Oriented Programming" width="400"><br>
-      <em><strong>Figure 15:</strong> Core Characteristics of Object-Oriented Programming.<br>
+      <em><strong>Figure 15:</strong> Abstraction example explained.<br>
       Source: <a href="https://www.google.com/search?sca_esv=bf58db3f14c3f703&lns_surface=26&biw=1536&bih=730&hl=en-GB&cs=0&udm=48&si=APYL9btjK_SNHmRaLFZVMyGWr-LxT8rQIr8yewLrph5b0QvV687i4otOMPkih6w3Y8GPY-maDUaze__uHYe2X44n5eCIDi2W7rZyuKfO2NDZJQn1hoE1M-7hn-J7hX01GESnFnfGvQxK8uZR63_UjbnJGRk2F-d4hHGkGDXjKkgHbOnYoXBwqqZOnypr53Jh5YD7MV4S4taI">Google Images Source</a></em>
     </td>
     <td align="center">
@@ -197,12 +197,12 @@ Similarly, **Petkov (2018)** explains that encapsulation ensures an object's **i
   <tr>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/d6868cfc-2102-4354-a598-7a9fd51c2913" alt="Encapsulation Principle Diagram" width="400"><br>
-      <em><strong>Figure 17:</strong> Visual Explanation of the Encapsulation Principle in OOP.<br>
+      <em><strong>Figure 17:</strong> Visual Explanation of inheritence in OOP.<br>
       Source: <a href="https://www.google.com/search?sca_esv=bf58db3f14c3f703&lns_surface=26&biw=1536&bih=730&hl=en-GB&udm=48&si=APYL9buGmpQYpE6338c1FuRm_huDhoS-SW7UwUk0c_FqJnHYAdXy75cy21r0nXDWc0BvJ8zApY0o1SUiCU17p9rAo1-3yzof0qhmnZZkPaa3Kw0RrvFh-F79R5uvCEMKOfqQzaznO4mIy_dZ1D-5WbP2RFEIinBI6Sekfqjs9A_UPRJ5Sx_sh9qmosQiqhQRv-M2JUB5_tFP">Google Images Source</a></em>
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/3e1e62e9-e9b7-4291-a82b-c9fac9c8686e" alt="Encapsulation and Access Control in OOP" width="400"><br>
-      <em><strong>Figure 18:</strong> Illustration of Access Control through Encapsulation in OOP.<br>
+      <em><strong>Figure 18:</strong> Illustration of how inheritence works in OOP.<br>
       Source: <a href="https://www.google.com/search?sca_esv=bf58db3f14c3f703&lns_surface=26&biw=1536&bih=730&hl=en-GB&udm=48&si=APYL9buGmpQYpE6338c1FuRm_huDhoS-SW7UwUk0c_FqJnHYAdXy75cy21r0nXDWc0BvJ8zEDuhIoIEHSgrglm7pY3VPkc2wFCfanzhxxeH6Jz49GyW3_qCcRSkGyNuHupu2PpZOKVUHejhjy0jxl5iUpoKFE5sFv8E8AqHS41_xw23c7n98A-6pQqezAJtA8MgaXBz0oyof">Google Images Source</a></em>
     </td>
   </tr>
@@ -221,12 +221,12 @@ Similarly, **Petkov (2018)** explains that encapsulation ensures an object's **i
   <tr>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/f75e1fa6-4d3d-482a-a899-6951df73a220" alt="Why Java is not 100% OOP - Comparison" width="400"><br>
-      <em><strong>Figure 19:</strong> Visual breakdown of why Java is not considered 100% Object-Oriented.<br>
+      <em><strong>Figure 19:</strong> What polymorphism is.<br>
       Source: <a href="https://www.google.com/search?sca_esv=bf58db3f14c3f703&lns_surface=26&biw=1536&bih=730&hl=en-GB&udm=48&si=APYL9buGmpQYpE6338c1FuRm_huDhoS-SW7UwUk0c_FqJnHYAdXy75cy21r0nXDWc0BvJ8wP5bjRmWPgZiF7RBFWOUiAe6iCRYtY4XJm2kHN40nVLiQmvyPTJy6AoRY-8ZzBL9LlMdmKD0GwBQwKPAzDkxioAASwSVm2-OwzrYAbZPVzdVHbYFR-tDFu4yGP0xRP-3jnxdgg">Google Images Source</a></em>
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/5f6d52eb-82ae-4988-a052-586265b1e26a" alt="Java Not Fully OOP Explained" width="400"><br>
-      <em><strong>Figure 20:</strong> Key reasons Java is not fully Object-Oriented.<br>
+      <em><strong>Figure 20:</strong> Polymorphism example in OOP.<br>
       Source: <a href="https://www.scaler.com/topics/why-java-is-not-100-object-oriented/">Scaler.com</a></em>
     </td>
   </tr>
@@ -246,7 +246,7 @@ The **SOLID principles**, introduced by software engineer **Robert C. Martin** (
   <tr>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/50a14cdf-b3a2-4eeb-99b8-90c7bfcde7bb" alt="SOLID Principles Overview" width="400"><br>
-      <em><strong>Figure 21:</strong> Overview of SOLID principles in object-oriented design.<br>
+      <em><strong>Figure 21:</strong> SOLID principles in object-oriented design.<br>
       Source: <a href="https://www.google.com/search?sca_esv=bf58db3f14c3f703&lns_surface=26&biw=1536&bih=730&hl=en-GB&udm=48&si=APYL9btjK_SNHmRaLFZVMyGWr-LxT8rQIr8yewLrph5b0QvV687i4otOMPkih6w3Y8GPY-kNNI3Vc4yxs1obaPZIB9bxSQ3_dPiIdMWDz11lZmPtDKykfGbDrC7owqkdQNdmGsvKVDBojrn-tXjMFWTgxg0aFWzLrzMiUwmRp-f0ALE3TPoLk8ZbG5RRy0kFjiIhsi9sb_xb">Google Images Source</a></em>
     </td>
     <td align="center">
@@ -286,12 +286,12 @@ Together, these principles help structure software that is not only functional b
   <tr>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/608d8d3d-5e9f-48ee-b351-41fdcdce1a93" alt="Design Types Diagram" width="300"><br>
-      <em><strong>Figure 23:</strong> Diagram representing different types of software design.<br>
+      <em><strong>Figure 23:</strong> Diagram representing patterns of software design.<br>
       Source: <a href="https://www.google.com/search?sca_esv=bf58db3f14c3f703&lns_surface=26&biw=1536&bih=730&hl=en-GB&udm=48&si=APYL9btjK_SNHmRaLFZVMyGWr-LxT8rQIr8yewLrph5b0QvV687i4otOMPkih6w3Y8GPY-keZgV5R_k-tYeq8rtQGk6aUd1QUSTUvXLVZgaXLq2dx5l9LR-ptadUGZrkQ9uGFtXBU6LcacLkb142_BMqC2JmPpSTDgh2e74ZOToCh9AH5TrAIdZi67iemkTj-wfvs84qe_fj">Google Images Source</a></em>
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/0d045852-a57b-4497-a9dd-eebe1f4b4319" alt="Types of Design Patterns" width="400"><br>
-      <em><strong>Figure 24:</strong> Classification of design patterns into Creational, Structural, and Behavioral types.<br>
+      <em><strong>Figure 24:</strong> Classification of design patterns into Creational, Structural and Behavioral types.<br>
       Source: <a href="https://www.google.com/search?sca_esv=bf58db3f14c3f703&lns_surface=26&biw=1536&bih=730&hl=en-GB&cs=0&udm=48&si=APYL9buGmpQYpE6338c1FuRm_huDhoS-SW7UwUk0c_FqJnHYAdXy75cy21r0nXDWc0BvJ8wsdn7XttmtjxZdHL_ZEWR_oQkcnrlhM4H_gn4-qTujiuClGYWEVSF8Vk9wsPct30NJw1HJ5rwtDnZGA3eljZayHwAt-i6UhQJQgflN4lwhuRX5Z6c1dZgIsxl70j0Z2PNgzb6k">Google Images Source</a></em>
     </td>
   </tr>
@@ -348,11 +348,11 @@ OOP’s focus on **mutable state** and **object identity** may conflict with fun
 
 Object-oriented programming (OOP) plays a vital role in developing scalable and maintainable software. Its principles—**encapsulation**, **abstraction**, **inheritance** and **polymorphism** promote modularity and reusability. With **SOLID principles** and **design patterns**, OOP becomes more structured and adaptable to change.
 
-As shown in real-world applications like **Android**, **Unity**, and **Salesforce**, OOP enhances flexibility and efficiency. However, challenges such as **steep learning curves** and **performance trade-offs** must be considered. Understanding OOP remains essential as technologies evolve to ensure software systems are robust.
+As shown in real-world applications like **Android**, **Unity** and **Salesforce**, OOP enhances flexibility and efficiency. However, challenges such as **steep learning curves** and **performance trade-offs** must be considered. Understanding OOP remains essential as technologies evolve to ensure software systems are robust.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/d35d85d0-4e37-4689-b2b1-5b435113fd11" alt="Image Example" width="600"><br>
-  <em><strong>Figure 25:</strong> Illustration depicting advanced design concepts or principles in software engineering.<br>
+  <em><strong>Figure 25:</strong> Illustration of concept or principles of OOP.<br>
   Source: <a href="https://www.google.com/search?sca_esv=bf58db3f14c3f703&lns_surface=26&biw=1536&bih=730&hl=en-GB&udm=48&si=APYL9buGmpQYpE6338c1FuRm_huDhoS-SW7UwUk0c_FqJnHYAdXy75cy21r0nXDWc0BvJ8ygLpkgMZel3habCsYMHojP4jd6S1qNLoblpawPwa5jhXoNRC6o4bsCps2oK6MjHBj5QxQw-MfzFmc8jOnwr9i0m0ZJT101KeOBrAWvrg4JSlmED1hCdd13UhxMkBJOhQaKPOVS">Google Images Source</a></em>
 </p>
 
