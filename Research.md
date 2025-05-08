@@ -133,7 +133,7 @@ As shown in **Figure 9**, object like a **person** is associated with methods su
 ### 4️⃣ Instances  
 An **instance** is a specific realization of a class. When a class is instantiated, memory is allocated for the **object** and its attributes are initialized. Brusca (2022) explains that **instances** are structurally identical to their **class** but hold unique **data values**. For example, two **instances** of the **Car class** may represent different cars with distinct **colors** and **models**.
 
-As shown in **Figure 11**, the relationship between **classes and instances** demonstrates how objects are derived from a class. Each instance retains the structure defined by its class but stores distinct values for attributes such as **name, age and role** in the example provided. Additionally, **Figure 12** illustrates the **creation of instances and emphasizes how different objects are instantiated from the same class definition. 
+As shown in **Figure 11**, the relationship between **classes and instances** demonstrates how objects are derived from a class. Each instance retains the structure defined by its class but stores distinct values for attributes such as **name, age and role** in the example provided. Additionally, **Figure 12** illustrates the **creation of instances** and emphasizes how different objects are instantiated from the same class definition. 
 
 
 <table>
