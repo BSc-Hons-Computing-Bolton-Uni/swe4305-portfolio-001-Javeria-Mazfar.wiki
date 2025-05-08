@@ -17,10 +17,21 @@ Object-oriented programming (OOP) is a paradigm that has significantly shaped mo
 
 For example, in a banking system, objects such as a bank account, a bank customer and a bank manager can represent distinct components of the system.
 
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/d33c46d6-1ada-4ecb-9137-c0bfdab3da51" alt="Download" width="300"><br>
+      <em><strong>Figure 1:</strong> Overview of Object-Oriented Programming.<br>
+      Source: <a href="https://medium.com/@satishlokhande5674/object-oriented-programming-f1a9660c04b8">Medium</a></em>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/e6e3afc7-5a53-40bd-8434-1f15da563f2f" alt="Unnamed" width="400"><br>
+      <em><strong>Figure 2:</strong> Pillars of Object-Oriented Programming.<br>
+      Source: <a href="https://blog.devgenius.io/object-oriented-programming-f0107bf139c8">DevGenius</a></em>
+    </td>
+  </tr>
+</table>
 
-<img src="https://github.com/user-attachments/assets/d33c46d6-1ada-4ecb-9137-c0bfdab3da51" alt="Download" width="300">
-
-<img src="https://github.com/user-attachments/assets/e6e3afc7-5a53-40bd-8434-1f15da563f2f" alt="Unnamed" width="400">
 
 
 However, **Weisfeld (2008)** highlights that while OOP has been around since the 1960s, its adoption was initially slowed by the prevalence of non-OOP legacy systems. These systems, though functional, often lacked the flexibility and modularity offered by OOP.
@@ -31,37 +42,100 @@ However, **Weisfeld (2008)** highlights that while OOP has been around since the
 
 Object-oriented programming contains various structures, known as the building blocks of OOP. As stated by Ghorpade and Wadkar (2023), OOP enhances **modularity**, **reusability** and **maintainability** in software systems.
 
-<img src="https://github.com/user-attachments/assets/f3e6e2de-03b0-481b-aa27-29eac0e24910" alt="2022_09_image-102" width="400">
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/f3e6e2de-03b0-481b-aa27-29eac0e24910" alt="OOP Concepts Java Diagram" width="400"><br>
+      <em><strong>Figure 3:</strong> Key Object-Oriented Programming Concepts in Java.<br>
+      Source: <a href="https://www.shiksha.com/online-courses/articles/oops-concepts-in-java/">Shiksha</a></em>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/981bf421-6c3a-4372-abad-74b14ab65957" alt="OOP Principles Visual Summary" width="400"><br>
+      <em><strong>Figure 4:</strong> Visual Summary of Object-Oriented Programming Principles.<br>
+      Source: <a href="https://www.linkedin.com/posts/waqarullah%E2%9C%85_oop-coding-objectorientedprogramming-activity-7239671124207251456-cWr-">LinkedIn</a></em>
+    </td>
+  </tr>
+</table>
 
-<img src="https://github.com/user-attachments/assets/981bf421-6c3a-4372-abad-74b14ab65957" alt="5a2d561e9823dacfecdda467290b4724" width="400">
 
 
 
 ### 1️⃣ Objects  
 An **object** is an instance of a class that encapsulates both **state** (attributes) and **behavior** (methods). Objects model real-world entities or abstract concepts. For example, a **Car object** may have attributes like **color** and **model**, and methods such as **start** and **accelerate** (Ghorpade and Wadkar, 2023). **Objects** are pivotal in OOP as they promote **modularity** and simplify **debugging** and **maintenance**.
 
-<img src="https://github.com/user-attachments/assets/81d52a4d-fd7a-4733-99fc-4b8705f3855f" alt="1_wiNoE0YWZ94OrdlU850TWg" width="400">
-<img src="https://github.com/user-attachments/assets/cfb22d94-f1fe-4bc4-ab8f-5e6e3c1bc012" alt="object-instance-of-class" width="400">
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/81d52a4d-fd7a-4733-99fc-4b8705f3855f" alt="Class and Object Concept in OOP" width="400"><br>
+      <em><strong>Figure 5:</strong> Illustration of Class and Object in Object-Oriented Programming.<br>
+      Source: <a href="https://www.enjoyalgorithms.com/blog/classe-and-object-in-oops/">EnjoyAlgorithms</a></em>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/cfb22d94-f1fe-4bc4-ab8f-5e6e3c1bc012" alt="Object as Instance of Class" width="400"><br>
+      <em><strong>Figure 6:</strong> Object as an Instance of a Class in OOP.<br>
+      Source: <a href="https://bparanj.gitbooks.io/ruby-basics/content/third_chapter.html">GitBook: Ruby Basics</a></em>
+    </td>
+  </tr>
+</table>
 
 
 ### 2️⃣ Classes  
 A **class** serves as a blueprint for creating objects, defining their **structure** and **behavior**. According to Brusca (2022), **classes** allow for the creation of multiple objects with shared **attributes** and **functionalities**. For instance, a **Car class** might define attributes like **color** and **engineType** and methods such as **drive** and **brake**. Each **object** instantiated from this class inherits these characteristics.
 
-<img src="https://github.com/user-attachments/assets/6db65849-37c5-4b7a-aea4-05a34e66bd37" alt="inheritance" width="400">
-<img src="https://github.com/user-attachments/assets/0c6ea1e3-ec2c-41ac-b435-5757833b5b8d" alt="class_oops_in_php" width="400">
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/6db65849-37c5-4b7a-aea4-05a34e66bd37" alt="Inheritance in Java OOP" width="400"><br>
+      <em><strong>Figure 7:</strong> Visualization of Inheritance Using Java Classes and Objects.<br>
+      Source: <a href="https://levelup.gitconnected.com/java-classes-and-objects-a312db4bc785">LevelUp on GitConnected</a></em>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/0c6ea1e3-ec2c-41ac-b435-5757833b5b8d" alt="Class Concept in OOP using PHP" width="400"><br>
+      <em><strong>Figure 8:</strong> Representation of a Class in OOP Using PHP.<br>
+      Source: <a href="https://www.freeonlinetest.in/tutorials/class-in-oops/">FreeOnlineTest Tutorials</a></em>
+    </td>
+  </tr>
+</table>
+
 
 ### 3️⃣ Methods  
 **Methods** are functions defined within a class that describe the **behaviors** of an object. As highlighted by Raut (2020), **methods** operate on the **data** encapsulated within an object and are essential for implementing **object interactions**. For example, a **Car class** might include a method **start** to initiate the car's **engine**.
 
-<img src="https://github.com/user-attachments/assets/ca205e02-86a3-46f5-834e-7e7a4ce7aa14" alt="Methods Example" width="300">
-<img src="https://github.com/user-attachments/assets/e79eae8a-7fd3-44a9-9274-c5ad1e8afed6" alt="Design Example" width="300">
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/ca205e02-86a3-46f5-834e-7e7a4ce7aa14" alt="Method Example in OOP" width="300"><br>
+      <em><strong>Figure 9:</strong> Example of a Method Defined Inside a Class in OOP.<br>
+      Source: <a href="https://www.google.com/search?q=oop+method+class+example">Google Image Search</a></em>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/e79eae8a-7fd3-44a9-9274-c5ad1e8afed6" alt="Object Property Method Diagram" width="300"><br>
+      <em><strong>Figure 10:</strong> Diagram Showing Relationship Between Object, Property, and Method.<br>
+      Source: <a href="https://medium.com/@jordanIrabor/oops-here-comes-the-oop-26b103be2d83">Medium</a></em>
+    </td>
+  </tr>
+</table>
+
 
 
 ### 4️⃣ Instances  
 An **instance** is a specific realization of a class. When a class is instantiated, memory is allocated for the **object** and its attributes are initialized. Brusca (2022) explains that **instances** are structurally identical to their **class** but hold unique **data values**. For example, two **instances** of the **Car class** may represent different cars with distinct **colors** and **models**.
 
-<img src="https://github.com/user-attachments/assets/14629bf3-c453-4eb2-a4ce-52daa8ddb971" alt="Classes and Instances" width="400">
-<img src="https://github.com/user-attachments/assets/fe30b3a2-1604-4e39-ba68-5e1d3dee00cd" alt="OOP Instance Examples" width="400">
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/14629bf3-c453-4eb2-a4ce-52daa8ddb971" alt="OOP Classes and Instances Diagram" width="400"><br>
+      <em><strong>Figure 11:</strong> Diagram Explaining the Relationship Between Classes and Instances in OOP.<br>
+      Source: <a href="https://www.google.com/search?q=oop+classes+instances+diagram">Google Image Search</a></em>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/fe30b3a2-1604-4e39-ba68-5e1d3dee00cd" alt="OOP Instances in C++ Example" width="400"><br>
+      <em><strong>Figure 12:</strong> Instance Creation in Object-Oriented Programming Using C++.<br>
+      Source: <a href="https://www3.ntu.edu.sg/home/ehchua/programming/cpp/cp3_OOP.html">NTU: C++ OOP Tutorial</a></em>
+    </td>
+  </tr>
+</table>
+
 
 ---
 
@@ -73,8 +147,21 @@ Object-Oriented Programming (OOP) is founded on four core principles:
 
 **Encapsulation** involves bundling **data** and the **methods** that operate on that data within a single unit, typically a **class**. This principle restricts direct access to some of an object's components, which is a means of preventing unintended interference and misuse. As stated by **Saharawat (2023)**, encapsulation uses **access specifiers** like **public**, **private** and **protected** to control access to the internal state of objects. For instance, in a **BankAccount class**, the **balance** can be kept **private** and access to it can be controlled through **public methods** like **Deposit** and **Withdraw**. This ensures that the internal representation of the object is hidden from the outside, exposing only what is necessary for the object's use.
 
-<img src="https://github.com/user-attachments/assets/6fd9f3ce-6337-4cbc-acd3-447b0686088a" alt="Image 1" width="400">
-<img src="https://github.com/user-attachments/assets/0aef32e9-8a1c-47c9-a91f-171cdca355ea" alt="Image 2" width="400">
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/6fd9f3ce-6337-4cbc-acd3-447b0686088a" alt="Encapsulation Overview Diagram" width="400"><br>
+      <em><strong>Figure 13:</strong> Visual Introduction to Encapsulation in Object-Oriented Programming.<br>
+      Source: <a href="https://www.linkedin.com/posts/dilshan-dekumpitiya-2a57a0183_introduction-of-encapsulation-oop-object-activity-7095072469257973761-yY5Y">LinkedIn Post by Dilshan Dekumpitiya</a></em>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/0aef32e9-8a1c-47c9-a91f-171cdca355ea" alt="JavaScript Encapsulation Example" width="400"><br>
+      <em><strong>Figure 14:</strong> Example of Encapsulation in JavaScript Using OOP Principles.<br>
+      Source: <a href="https://viktor-kukurba.medium.com/object-oriented-programming-in-javascript-4-encapsulation-4f9165cd26f9">Medium: Viktor Kukurba</a></em>
+    </td>
+  </tr>
+</table>
+
 
 
 Similarly, **Petkov (2018)** explains that encapsulation ensures an object's **internal state** is shielded from external modification, promoting a controlled interaction through **public methods**. This design promotes a clear separation between an object's **internal state** and its **external behavior**, enhancing **modularity** and reducing **complexity**.
@@ -83,9 +170,21 @@ Similarly, **Petkov (2018)** explains that encapsulation ensures an object's **i
 
 **Abstraction** focuses on exposing only the **essential features** of an object while hiding the complex **implementation details**. This principle simplifies interaction with complex systems by providing a clear **interface**. As per **Saharawat (2023)**, abstraction allows users to interact with objects without needing to understand the intricate workings behind them. For example, when using a **car**, a driver interacts with controls like the **steering wheel** and **pedals** without needing to comprehend the **engine's mechanics**.
 
-<img src="https://github.com/user-attachments/assets/beea6ab6-591c-46e7-90d5-247bf86a243c" alt="Characteristics of Object-Oriented Programming" width="400">
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/beea6ab6-591c-46e7-90d5-247bf86a243c" alt="Characteristics of Object-Oriented Programming" width="400"><br>
+      <em><strong>Figure 15:</strong> Core Characteristics of Object-Oriented Programming.<br>
+      Source: <a href="https://www.google.com/search?sca_esv=bf58db3f14c3f703&lns_surface=26&biw=1536&bih=730&hl=en-GB&cs=0&udm=48&si=APYL9btjK_SNHmRaLFZVMyGWr-LxT8rQIr8yewLrph5b0QvV687i4otOMPkih6w3Y8GPY-maDUaze__uHYe2X44n5eCIDi2W7rZyuKfO2NDZJQn1hoE1M-7hn-J7hX01GESnFnfGvQxK8uZR63_UjbnJGRk2F-d4hHGkGDXjKkgHbOnYoXBwqqZOnypr53Jh5YD7MV4S4taI">Google Images Source</a></em>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/04b1ccdc-ac90-4bea-b675-6e1bcb07be4e" alt="Abstraction Diagram in OOP" width="400"><br>
+      <em><strong>Figure 16:</strong> Illustration of Abstraction in Object-Oriented Programming.<br>
+      Source: <a href="https://medium.com/@abhaykumars/unraveling-the-power-of-abstraction-a-deep-dive-into-simplifying-complexity-9979bcb03ebb">Medium: Abhay Kumars</a></em>
+    </td>
+  </tr>
+</table>
 
-<img src="https://github.com/user-attachments/assets/04b1ccdc-ac90-4bea-b675-6e1bcb07be4e" alt="Abstraction" width="400">
 
 
 **Petkov (2018)** further illustrates abstraction by comparing it to using a **coffee machine**: users press buttons to make coffee without knowing the **internal processes**. This approach promotes **simplicity** and reduces the impact of changes in the **internal implementation** on the overall system.
@@ -94,8 +193,21 @@ Similarly, **Petkov (2018)** explains that encapsulation ensures an object's **i
 
 **Inheritance** allows a new class, known as a **subclass**, to acquire the **properties** and **behaviors** of an existing class, referred to as a **superclass**. This mechanism promotes **code reusability** and establishes a hierarchical relationship between classes. According to **Saharawat (2023)**, inheritance enables the creation of **specialized classes** that build upon the foundation of existing ones, facilitating the **extension** and **maintenance** of code.
 
-<img src="https://github.com/user-attachments/assets/d6868cfc-2102-4354-a598-7a9fd51c2913" alt="Image 1" width="400">
-<img src="https://github.com/user-attachments/assets/3e1e62e9-e9b7-4291-a82b-c9fac9c8686e" alt="Image 2" width="400">
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/d6868cfc-2102-4354-a598-7a9fd51c2913" alt="Encapsulation Principle Diagram" width="400"><br>
+      <em><strong>Figure 17:</strong> Visual Explanation of the Encapsulation Principle in OOP.<br>
+      Source: <a href="https://www.google.com/search?sca_esv=bf58db3f14c3f703&lns_surface=26&biw=1536&bih=730&hl=en-GB&udm=48&si=APYL9buGmpQYpE6338c1FuRm_huDhoS-SW7UwUk0c_FqJnHYAdXy75cy21r0nXDWc0BvJ8zApY0o1SUiCU17p9rAo1-3yzof0qhmnZZkPaa3Kw0RrvFh-F79R5uvCEMKOfqQzaznO4mIy_dZ1D-5WbP2RFEIinBI6Sekfqjs9A_UPRJ5Sx_sh9qmosQiqhQRv-M2JUB5_tFP">Google Images Source</a></em>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/3e1e62e9-e9b7-4291-a82b-c9fac9c8686e" alt="Encapsulation and Access Control in OOP" width="400"><br>
+      <em><strong>Figure 18:</strong> Illustration of Access Control through Encapsulation in OOP.<br>
+      Source: <a href="https://www.google.com/search?sca_esv=bf58db3f14c3f703&lns_surface=26&biw=1536&bih=730&hl=en-GB&udm=48&si=APYL9buGmpQYpE6338c1FuRm_huDhoS-SW7UwUk0c_FqJnHYAdXy75cy21r0nXDWc0BvJ8zEDuhIoIEHSgrglm7pY3VPkc2wFCfanzhxxeH6Jz49GyW3_qCcRSkGyNuHupu2PpZOKVUHejhjy0jxl5iUpoKFE5sFv8E8AqHS41_xw23c7n98A-6pQqezAJtA8MgaXBz0oyof">Google Images Source</a></em>
+    </td>
+  </tr>
+</table>
+
 
 
 **Tykhomyrov (2006)** discusses the "**is-a**" relationship inherent in inheritance, where a **subclass** represents a more specific type of its **superclass**. For instance, a **Dog class** can inherit from an **Animal class**, signifying that a **dog "is an" animal**. This relationship allows subclasses to **override** or **extend** the functionalities of their **superclasses**, providing **flexibility** and **adaptability** in code design.
@@ -105,8 +217,21 @@ Similarly, **Petkov (2018)** explains that encapsulation ensures an object's **i
 **Polymorphism** enables objects to be treated as instances of their **parent class** rather than their **actual class**. This principle allows for methods to behave differently based on the **object** that is invoking them. **Saharawat (2023)** notes that polymorphism can be achieved through **method overloading**, where multiple methods have the **same name** but **different parameters** and **method overriding**, where a **subclass** provides a specific implementation of a method already defined in its **superclass**.
 
 
-<img src="https://github.com/user-attachments/assets/f75e1fa6-4d3d-482a-a899-6951df73a220" alt="Download Image 1" width="400">
-<img src="https://github.com/user-attachments/assets/5f6d52eb-82ae-4988-a052-586265b1e26a" alt="Download Image 2" width="400">
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/f75e1fa6-4d3d-482a-a899-6951df73a220" alt="Why Java is not 100% OOP - Comparison" width="400"><br>
+      <em><strong>Figure 19:</strong> Visual breakdown of why Java is not considered 100% Object-Oriented.<br>
+      Source: <a href="https://www.google.com/search?sca_esv=bf58db3f14c3f703&lns_surface=26&biw=1536&bih=730&hl=en-GB&udm=48&si=APYL9buGmpQYpE6338c1FuRm_huDhoS-SW7UwUk0c_FqJnHYAdXy75cy21r0nXDWc0BvJ8wP5bjRmWPgZiF7RBFWOUiAe6iCRYtY4XJm2kHN40nVLiQmvyPTJy6AoRY-8ZzBL9LlMdmKD0GwBQwKPAzDkxioAASwSVm2-OwzrYAbZPVzdVHbYFR-tDFu4yGP0xRP-3jnxdgg">Google Images Source</a></em>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/5f6d52eb-82ae-4988-a052-586265b1e26a" alt="Java Not Fully OOP Explained" width="400"><br>
+      <em><strong>Figure 20:</strong> Key reasons Java is not fully Object-Oriented.<br>
+      Source: <a href="https://www.scaler.com/topics/why-java-is-not-100-object-oriented/">Scaler.com</a></em>
+    </td>
+  </tr>
+</table>
+
 
 
 **Tykhomyrov (2006)** emphasizes that polymorphism allows for **dynamic method invocation**, where the call to an overridden method is resolved at **runtime**, enabling **flexible** and **extensible** code. This capability is fundamental in designing systems that can handle new, unforeseen situations gracefully.
@@ -117,8 +242,21 @@ Similarly, **Petkov (2018)** explains that encapsulation ensures an object's **i
 
 The **SOLID principles**, introduced by software engineer **Robert C. Martin** (often referred to as "Uncle Bob"), serve as foundational guidelines for designing robust, maintainable and scalable object-oriented software systems. These five principles help developers write code that is easier to manage, test and expand over time.
 
-<img src="https://github.com/user-attachments/assets/50a14cdf-b3a2-4eeb-99b8-90c7bfcde7bb" alt="SOLID Principles" width="400">
-<img src="https://github.com/user-attachments/assets/2a1606cd-e08a-46a4-8f5a-1d8eab90f259" alt="Image Description" width="400">
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/50a14cdf-b3a2-4eeb-99b8-90c7bfcde7bb" alt="SOLID Principles Overview" width="400"><br>
+      <em><strong>Figure 21:</strong> Overview of SOLID principles in object-oriented design.<br>
+      Source: <a href="https://www.google.com/search?sca_esv=bf58db3f14c3f703&lns_surface=26&biw=1536&bih=730&hl=en-GB&udm=48&si=APYL9btjK_SNHmRaLFZVMyGWr-LxT8rQIr8yewLrph5b0QvV687i4otOMPkih6w3Y8GPY-kNNI3Vc4yxs1obaPZIB9bxSQ3_dPiIdMWDz11lZmPtDKykfGbDrC7owqkdQNdmGsvKVDBojrn-tXjMFWTgxg0aFWzLrzMiUwmRp-f0ALE3TPoLk8ZbG5RRy0kFjiIhsi9sb_xb">Google Images Source</a></em>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/2a1606cd-e08a-46a4-8f5a-1d8eab90f259" alt="SOLID Acronym Illustrated" width="400"><br>
+      <em><strong>Figure 22:</strong> Illustrated explanation of SOLID acronym and its five principles.<br>
+      Source: <a href="https://www.google.com/search?sca_esv=bf58db3f14c3f703&lns_surface=26&biw=1536&bih=730&hl=en-GB&udm=48&si=APYL9btjK_SNHmRaLFZVMyGWr-LxT8rQIr8yewLrph5b0QvV687i4otOMPkih6w3Y8GPY-mcqpq-OYFtfO4V906-z4MDUIa9WoTu5o3Kke-534Og_UDerM4fmx0AqCujU0l27y-Xnxsi28JTpB3o_TW0jxnDrdVIqtMR8EQTGw63YuTsdo8hVLTY_dhyBCD_366TH4duB0Vc">Google Images Source</a></em>
+    </td>
+  </tr>
+</table>
+
 
 
 ### 1️⃣ Single Responsibility Principle (SRP)  
@@ -144,9 +282,21 @@ Together, these principles help structure software that is not only functional b
 
 **Design patterns** provide standardized solutions to common software design problems, facilitating **code reuse** and **system scalability**. The "Gang of Four" (**GoF**) cataloged **23 classic design patterns**, which are categorized into **creational**, **structural** and **behavioral** patterns. **Creational patterns**, such as the **Singleton** and **Factory**, focus on **object creation mechanisms**. **Structural patterns**, like **Adapter** and **Composite**, emphasize **class and object composition**. **Behavioral patterns**, including **Observer** and **Strategy**, address **object interaction** and **responsibility distribution**. By implementing these patterns, developers can create codebases that are more **maintainable**, **adaptable** and resilient to change.
 
-<img src="https://github.com/user-attachments/assets/608d8d3d-5e9f-48ee-b351-41fdcdce1a93" alt="Design Types" width="300">
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/608d8d3d-5e9f-48ee-b351-41fdcdce1a93" alt="Design Types Diagram" width="300"><br>
+      <em><strong>Figure 23:</strong> Diagram representing different types of software design.<br>
+      Source: <a href="https://www.google.com/search?sca_esv=bf58db3f14c3f703&lns_surface=26&biw=1536&bih=730&hl=en-GB&udm=48&si=APYL9btjK_SNHmRaLFZVMyGWr-LxT8rQIr8yewLrph5b0QvV687i4otOMPkih6w3Y8GPY-keZgV5R_k-tYeq8rtQGk6aUd1QUSTUvXLVZgaXLq2dx5l9LR-ptadUGZrkQ9uGFtXBU6LcacLkb142_BMqC2JmPpSTDgh2e74ZOToCh9AH5TrAIdZi67iemkTj-wfvs84qe_fj">Google Images Source</a></em>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/0d045852-a57b-4497-a9dd-eebe1f4b4319" alt="Types of Design Patterns" width="400"><br>
+      <em><strong>Figure 24:</strong> Classification of design patterns into Creational, Structural, and Behavioral types.<br>
+      Source: <a href="https://www.google.com/search?sca_esv=bf58db3f14c3f703&lns_surface=26&biw=1536&bih=730&hl=en-GB&cs=0&udm=48&si=APYL9buGmpQYpE6338c1FuRm_huDhoS-SW7UwUk0c_FqJnHYAdXy75cy21r0nXDWc0BvJ8wsdn7XttmtjxZdHL_ZEWR_oQkcnrlhM4H_gn4-qTujiuClGYWEVSF8Vk9wsPct30NJw1HJ5rwtDnZGA3eljZayHwAt-i6UhQJQgflN4lwhuRX5Z6c1dZgIsxl70j0Z2PNgzb6k">Google Images Source</a></em>
+    </td>
+  </tr>
+</table>
 
-<img src="https://github.com/user-attachments/assets/0d045852-a57b-4497-a9dd-eebe1f4b4319" alt="Type of Design Pattern" width="400">
 
 ---
 
@@ -200,7 +350,12 @@ Object-oriented programming (OOP) plays a vital role in developing scalable and 
 
 As shown in real-world applications like **Android**, **Unity**, and **Salesforce**, OOP enhances flexibility and efficiency. However, challenges such as **steep learning curves** and **performance trade-offs** must be considered. Understanding OOP remains essential as technologies evolve to ensure software systems are robust.
 
-<img src="https://github.com/user-attachments/assets/d35d85d0-4e37-4689-b2b1-5b435113fd11" alt="Image Example" width="600">
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d35d85d0-4e37-4689-b2b1-5b435113fd11" alt="Image Example" width="600"><br>
+  <em><strong>Figure 25:</strong> Illustration depicting advanced design concepts or principles in software engineering.<br>
+  Source: <a href="https://www.google.com/search?sca_esv=bf58db3f14c3f703&lns_surface=26&biw=1536&bih=730&hl=en-GB&udm=48&si=APYL9buGmpQYpE6338c1FuRm_huDhoS-SW7UwUk0c_FqJnHYAdXy75cy21r0nXDWc0BvJ8ygLpkgMZel3habCsYMHojP4jd6S1qNLoblpawPwa5jhXoNRC6o4bsCps2oK6MjHBj5QxQw-MfzFmc8jOnwr9i0m0ZJT101KeOBrAWvrg4JSlmED1hCdd13UhxMkBJOhQaKPOVS">Google Images Source</a></em>
+</p>
+
 
 
 ---
