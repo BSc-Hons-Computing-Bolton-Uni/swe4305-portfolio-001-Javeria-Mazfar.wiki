@@ -33,14 +33,14 @@ For example, in a banking system, objects such as a bank account, a bank custome
 </table>
 
 
-As shown in **Figure 2**, the pillars of OOP include **abstraction, encapsulation, inheritance, and polymorphism**.
+As shown in **Figure 2**, the pillars of OOP include **abstraction, encapsulation, inheritance and polymorphism**.
 However, **Weisfeld (2008)** highlights that while OOP has been around since the 1960s, its adoption was initially slowed by the prevalence of non-OOP legacy systems. These systems, though functional, often lacked the flexibility and modularity offered by OOP.
 
 ---
 
 ## <img src="https://github.com/user-attachments/assets/062bd67b-8b92-45cd-9610-572ab0db6fbe" alt="9677982" width="40" style="margin-right: 30px;"> Structure of Object-Oriented Programming
 
-Object-oriented programming contains various structures, known as the building blocks of OOP. As stated by Ghorpade and Wadkar (2023), OOP enhances **modularity**, **reusability** and **maintainability** in software systems. As shown in **Figure 3**, OOP concepts in Java illustrate how real-world entities, such as a human, can be represented through **classes, objects, properties and methods**. Similarly, **Figure 4** visually summarizes OOP principles using a structured model, reinforcing key concepts like **abstraction, encapsulation, inheritance and polymorphism**.
+Object-oriented programming contains various structures, known as the building blocks of OOP. As stated by Ghorpade and Wadkar (2023), OOP enhances **modularity**, **reusability** and **maintainability** in software systems. As shown in **Figure 3**, OOP concepts in Java illustrate how real-world entities such as a human, can be represented through **classes, objects, properties and methods**. Similarly, **Figure 4** visually summarizes OOP principles using a structured model and reinforce key concepts.
 
 <table>
 
@@ -65,7 +65,7 @@ Object-oriented programming contains various structures, known as the building b
 
 ### 1️⃣ Objects  
 An **object** is an instance of a class that encapsulates both **state** (attributes) and **behavior** (methods). Objects model real-world entities or abstract concepts. For example, a **Car object** may have attributes like **color** and **model**, and methods such as **start** and **accelerate** (Ghorpade and Wadkar, 2023). **Objects** are pivotal in OOP as they promote **modularity** and simplify **debugging** and **maintenance**. 
-As shown in **Figure 5**, an object in OOP consists of attributes (such as brand and specifications) and behaviors (such as calling or texting, in the case of a smartphone example). This encapsulation of data and actions is a key principle of object-oriented design. Additionally, **Figure 6** highlights that an object is always an **instance of a class**, reinforcing the core structure of OOP, where classes define templates that objects instantiate.
+As shown in **Figure 5**, an object in OOP consists of attributes (such as brand and specifications) and behaviors (such as calling or texting, in the case of a smartphone example). Additionally, **Figure 6** highlights that an object is always an **instance of a class**, reinforcing the core structure of OOP, where classes define templates that objects instantiate.
 
 
 <table>
@@ -87,7 +87,7 @@ As shown in **Figure 5**, an object in OOP consists of attributes (such as brand
 ### 2️⃣ Classes  
 A **class** serves as a blueprint for creating objects, defining their **structure** and **behavior**. According to Brusca (2022), **classes** allow for the creation of multiple objects with shared **attributes** and **functionalities**. For instance, a **Car class** might define attributes like **color** and **engineType** and methods such as **drive** and **brake**. Each **object** instantiated from this class inherits these characteristics. 
 
-As shown in **Figure 7**, inheritance plays a key role in class-based programming. The diagram highlights how a **parent class (Animal)** can pass attributes and behaviors down to its **child classes (Dog, Cat and Cow)** in Java. This demonstrates one of the fundamental principles of OOP: allowing objects to share and extend characteristics efficiently. Additionally, **Figure 8** illustrates how a **class structure** works in OOP using PHP, where multiple **objects (Audi, BMW, Bugatti)** are created from a **Car class**. Each object has different attributes, such as **price and color**, but they all share the underlying structure defined by the class. This representation reinforces the modular and reusable nature of OOP.
+As shown in **Figure 7**, inheritance plays a key role. The diagram highlights how a **parent class (Animal)** can pass attributes and behaviors down to its **child classes (Dog, Cat and Cow)** in Java. This demonstrates one of the fundamental principles of OOP which allows objects to share and extend characteristics. Additionally, **Figure 8** illustrates how a **class structure** works in OOP like multiple **objects (Audi, BMW, Bugatti)** are created from a **Car class**. Each object has different attributes, such as **price and color**, but they all share the underlying structure defined by the class.
 
 
 <table>
@@ -110,9 +110,7 @@ As shown in **Figure 7**, inheritance plays a key role in class-based programmin
 **Methods** are functions defined within a class that describe the **behaviors** of an object. As highlighted by Raut (2020), **methods** operate on the **data** encapsulated within an object and are essential for implementing **object interactions**. For example, a **Car class** might include a method **start** to initiate the car's **engine**.
 
 
-As shown in **Figure 9**, methods are defined within a class and describe specific actions an object can perform. In this diagram, different objects like a **person** or **car** are associated with methods such as **waving, driving, and standing**, illustrating how objects execute behaviors within a system. 
-
-Additionally, **Figure 10** visually represents the relationship between an **object, property, and method** in OOP. The diagram shows that an **object** contains **properties** (attributes that define its state) and **methods** (actions the object can perform). This structure reinforces the connection between objects and their defined functionalities in an object-oriented system.
+As shown in **Figure 9**, object like a **person** is associated with methods such as **waving, driving and standing**, illustrating how objects execute behaviors within a system. Additionally, **Figure 10** shows that an **object** contains **properties** (attributes that define its state) and **methods** (actions the object can perform).
 
 
 <table>
@@ -135,9 +133,7 @@ Additionally, **Figure 10** visually represents the relationship between an **ob
 ### 4️⃣ Instances  
 An **instance** is a specific realization of a class. When a class is instantiated, memory is allocated for the **object** and its attributes are initialized. Brusca (2022) explains that **instances** are structurally identical to their **class** but hold unique **data values**. For example, two **instances** of the **Car class** may represent different cars with distinct **colors** and **models**.
 
-As shown in **Figure 11**, the relationship between **classes and instances** demonstrates how objects are derived from a class. Each instance retains the structure defined by its class but stores distinct values for attributes such as **name, age, and role** in the example provided. 
-
-Additionally, **Figure 12** illustrates the **creation of instances in C++ OOP**, emphasizing how different objects are instantiated from the same class definition. The diagram reinforces the idea that while **objects share the same structure**, they each carry unique **properties and behaviors**, depending on their initialization.
+As shown in **Figure 11**, the relationship between **classes and instances** demonstrates how objects are derived from a class. Each instance retains the structure defined by its class but stores distinct values for attributes such as **name, age and role** in the example provided. Additionally, **Figure 12** illustrates the **creation of instances and emphasizes how different objects are instantiated from the same class definition. 
 
 
 <table>
@@ -166,7 +162,7 @@ Object-Oriented Programming (OOP) is founded on four core principles:
 
 **Encapsulation** involves bundling **data** and the **methods** that operate on that data within a single unit, typically a **class**. This principle restricts direct access to some of an object's components, which is a means of preventing unintended interference and misuse. As stated by **Saharawat (2023)**, encapsulation uses **access specifiers** like **public**, **private** and **protected** to control access to the internal state of objects. For instance, in a **BankAccount class**, the **balance** can be kept **private** and access to it can be controlled through **public methods** like **Deposit** and **Withdraw**. This ensures that the internal representation of the object is hidden from the outside, exposing only what is necessary for the object's use.
 
-As shown in **Figure 13**, encapsulation ensures that an object's **internal state** remains hidden while only exposing necessary functionalities. **Figure 14** demonstrates encapsulation in JavaScript, showcasing how getter and setter methods restrict direct modification of private data.
+As shown in **Figure 13**, encapsulation ensures that an object's **internal state** remains hidden while only exposing necessary functionalities. **Figure 14** demonstrates encapsulation showcasing how getter and setter methods restrict direct modification of private data.
 
 <table>
   <tr>
@@ -191,7 +187,7 @@ Similarly, **Petkov (2018)** explains that encapsulation ensures an object's **i
 
 **Abstraction** focuses on exposing only the **essential features** of an object while hiding the complex **implementation details**. This principle simplifies interaction with complex systems by providing a clear **interface**. As per **Saharawat (2023)**, abstraction allows users to interact with objects without needing to understand the intricate workings behind them. For example, when using a **car**, a driver interacts with controls like the **steering wheel** and **pedals** without needing to comprehend the **engine's mechanics**.
 
-As shown in **Figure 15**, abstraction ensures that only relevant details of an object are visible to the user, keeping implementation hidden. **Figure 16** further illustrates abstraction in object-oriented programming, highlighting how an interface presents essential functionality while concealing technical details.
+As shown in **Figure 15**, abstraction ensures that only relevant details of an object are visible to the user, keeping implementation hidden. **Figure 16** further illustrates abstraction by highlighting how an interface presents essential functionality while concealing technical details.
 
 
 <table>
@@ -217,7 +213,7 @@ As shown in **Figure 15**, abstraction ensures that only relevant details of an 
 
 **Inheritance** allows a new class, known as a **subclass**, to acquire the **properties** and **behaviors** of an existing class, referred to as a **superclass**. This mechanism promotes **code reusability** and establishes a hierarchical relationship between classes. According to **Saharawat (2023)**, inheritance enables the creation of **specialized classes** that build upon the foundation of existing ones, facilitating the **extension** and **maintenance** of code.
 
-As shown in **Figure 17**, inheritance allows subclasses to derive attributes and methods from their parent class, ensuring consistency while enabling specialization. **Figure 18** further illustrates how subclasses extend the properties of a superclass, reinforcing the hierarchical structure in object-oriented programming.
+As shown in **Figure 17**, inheritance allows subclasses to derive attributes and methods from their parent class. **Figure 18** further illustrates how subclasses extend the properties of a superclass and reinforce the hierarchical structure in object-oriented programming.
 
 
 <table>
@@ -243,7 +239,7 @@ As shown in **Figure 17**, inheritance allows subclasses to derive attributes an
 
 **Polymorphism** enables objects to be treated as instances of their **parent class** rather than their **actual class**. This principle allows for methods to behave differently based on the **object** that is invoking them. **Saharawat (2023)** notes that polymorphism can be achieved through **method overloading**, where multiple methods have the **same name** but **different parameters** and **method overriding**, where a **subclass** provides a specific implementation of a method already defined in its **superclass**.
 
-As shown in **Figure 19**, polymorphism ensures that different objects can execute the same method in their own way, allowing flexible code execution. **Figure 20** further demonstrates how polymorphism is implemented in OOP, highlighting method overriding in Java.
+As shown in **Figure 19**, polymorphism ensures that different objects can execute the same method in their own way. **Figure 20** further demonstrates how polymorphism is implemented in OOP, highlighting method overriding in Java.
 
 
 <table>
@@ -272,7 +268,7 @@ As shown in **Figure 19**, polymorphism ensures that different objects can execu
 The **SOLID principles**, introduced by software engineer **Robert C. Martin** (often referred to as "Uncle Bob"), serve as foundational guidelines for designing robust, maintainable and scalable object-oriented software systems. These five principles help developers write code that is easier to manage, test and expand over time.
 
 
-As shown in **Figure 21**, SOLID principles enhance software architecture by enforcing modularity and reducing dependencies. **Figure 22** further illustrates the breakdown of the acronym, highlighting concepts like **Single Responsibility, Open/Closed, and Dependency Inversion**, which ensure flexible code design.
+As shown in **Figure 21**, these are the SOLID principles. **Figure 22** further illustrates the breakdown of the acronym and highlight concepts like **Single Responsibility, Open/Closed and Dependency Inversion**, which ensure flexible code design.
 
 <table>
   <tr>
@@ -314,7 +310,7 @@ Together, these principles help structure software that is not only functional b
 
 **Design patterns** provide standardized solutions to common software design problems, facilitating **code reuse** and **system scalability**. The "Gang of Four" (**GoF**) cataloged **23 classic design patterns**, which are categorized into **creational**, **structural** and **behavioral** patterns. **Creational patterns**, such as the **Singleton** and **Factory**, focus on **object creation mechanisms**. **Structural patterns**, like **Adapter** and **Composite**, emphasize **class and object composition**. **Behavioral patterns**, including **Observer** and **Strategy**, address **object interaction** and **responsibility distribution**. By implementing these patterns, developers can create codebases that are more **maintainable**, **adaptable** and resilient to change.
 
-As shown in **Figure 23**, design patterns help streamline software architecture by offering reusable solutions. **Figure 24** further classifies these patterns, detailing how they contribute to flexibility and maintainability in software development.
+As shown in **Figure 23**, are the types of design patterns. **Figure 24** further classifies these patterns and details how they contribute to flexibility and maintainability in software development.
 
 
 <table>
@@ -381,11 +377,11 @@ OOP’s focus on **mutable state** and **object identity** may conflict with fun
 
 ## 🏁 Conclusion 
 
-Object-oriented programming (OOP) plays a vital role in developing scalable and maintainable software. Its principles—**encapsulation**, **abstraction**, **inheritance** and **polymorphism** promote modularity and reusability. With **SOLID principles** and **design patterns**, OOP becomes more structured and adaptable to change.
+Object-oriented programming (OOP) plays a vital role in developing scalable and maintainable software. Its principles like **encapsulation**, **abstraction**, **inheritance** and **polymorphism** promote modularity and reusability. With **SOLID principles** and **design patterns**, OOP becomes more structured and adaptable to change.
 
 As shown in real-world applications like **Android**, **Unity** and **Salesforce**, OOP enhances flexibility and efficiency. However, challenges such as **steep learning curves** and **performance trade-offs** must be considered. Understanding OOP remains essential as technologies evolve to ensure software systems are robust.
 
-As shown in **Figure 25**, OOP enhances flexibility and efficiency across real-world applications like **Android, Unity, and Salesforce**. However, challenges such as **steep learning curves** and **performance trade-offs** must be considered. Understanding OOP remains essential as technologies evolve to ensure software systems remain robust.
+As shown in **Figure 25**, OOP improves flexibility across real-world applications like **Android, Unity and Salesforce**. However, challenges such as **steep learning curves** and **performance trade-offs** must be considered. Understanding OOP is essential as technologies evolve to ensure software systems remain robust.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/d35d85d0-4e37-4689-b2b1-5b435113fd11" alt="Image Example" width="600"><br>
